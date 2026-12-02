@@ -1,0 +1,12 @@
+{
+  "model": "lumi.gateway.acn011",
+  "friendlyName": "Smart Wall hub V1",
+  "firmwareVersion": "4.5.90_0011.0017",
+  "firmwareMD5": "6c26daf553d2491f62671aee0ce4605e",
+  "fileSize": 17971304,
+  "releaseNotes": "1. Optimize device-related functions \n2. Fix known issues",
+  "regions": [
+    "cn"
+  ],
+  "releaseDate": "2026-11-27"
+}

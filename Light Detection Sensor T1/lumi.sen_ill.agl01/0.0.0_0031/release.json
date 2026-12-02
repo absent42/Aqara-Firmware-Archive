@@ -1,0 +1,12 @@
+{
+  "model": "lumi.sen_ill.agl01",
+  "friendlyName": "Light Detection Sensor T1",
+  "firmwareVersion": "0.0.0_0031",
+  "firmwareMD5": "686e0d2e937b5b04e3fbab28b1f7c95e",
+  "fileSize": 219342,
+  "releaseNotes": "Change the network joining time from 30 seconds to 180 seconds.",
+  "regions": [
+    "au"
+  ],
+  "releaseDate": "2026-11-27"
+}

@@ -4,7 +4,7 @@
   "firmwareVersion": "0036",
   "firmwareMD5": "08d2818bed88d80d913e9d006f5514a3",
   "fileSize": 818158,
-  "releaseNotes": "",
+  "releaseNotes": "1.Fix known bugs",
   "regions": [
     "au",
     "cn",

@@ -1,0 +1,14 @@
+{
+  "model": "lumi.gateway.agl011",
+  "friendlyName": "Hub M200",
+  "firmwareVersion": "4.5.90_0011",
+  "firmwareMD5": "1a10c264737ebfa26e93040c949d4ef8",
+  "fileSize": 21012584,
+  "releaseNotes": "1. Optimized device-related functions 2. Fixed known issues",
+  "regions": [
+    "cn",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-02"
+}

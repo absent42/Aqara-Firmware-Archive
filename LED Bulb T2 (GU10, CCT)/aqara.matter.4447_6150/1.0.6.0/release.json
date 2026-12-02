@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_6150",
+  "friendlyName": "LED Bulb T2 (GU10, CCT)",
+  "firmwareVersion": "1.0.6.0",
+  "firmwareMD5": "c7226b1b5f3073446a296d461ea4688f",
+  "fileSize": 1113872,
+  "releaseNotes": "1. Fix known issues",
+  "regions": [
+    "au",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-11-27"
+}

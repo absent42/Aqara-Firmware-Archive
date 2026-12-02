@@ -1,0 +1,13 @@
+{
+  "model": "lumi.gateway.agl008",
+  "friendlyName": "Hub M100",
+  "firmwareVersion": "4.5.90_0011.0017",
+  "firmwareMD5": "7e788ff63d06d402da237e4796f0b8e8",
+  "fileSize": 21022824,
+  "releaseNotes": "Fix known issues, enhance system stability",
+  "regions": [
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-11-27"
+}

@@ -11,5 +11,5 @@ This product name covers more than one hardware model (region or revision varian
 ## [lumi.switch.agl004](lumi.switch.agl004/)
 
 - Regions: au, eu, kr, us
-- Latest: au: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/), eu: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/), kr: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/), us: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/)
-- Versions: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/) (2025-12-04)
+- Latest: au: [0.0.0_2732](lumi.switch.agl004/0.0.0_2732/), eu: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/), kr: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/), us: [0.0.0_2732](lumi.switch.agl004/0.0.0_2732/)
+- Versions: [0.0.0_2327](lumi.switch.agl004/0.0.0_2327/) (2025-12-04), [0.0.0_2732](lumi.switch.agl004/0.0.0_2732/) (2026-11-30)

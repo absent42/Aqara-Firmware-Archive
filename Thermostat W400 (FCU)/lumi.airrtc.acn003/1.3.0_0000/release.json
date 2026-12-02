@@ -1,0 +1,16 @@
+{
+  "model": "lumi.airrtc.acn003",
+  "friendlyName": "Thermostat W400 (FCU)",
+  "firmwareVersion": "1.3.0_0000",
+  "firmwareMD5": "ce574ed67864d1141d04872c42e0bbf2",
+  "fileSize": 27340904,
+  "releaseNotes": "1. Fixed known issues\n2. Optimized user experience",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-01"
+}

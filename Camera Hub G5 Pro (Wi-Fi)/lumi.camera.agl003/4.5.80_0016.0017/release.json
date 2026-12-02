@@ -4,9 +4,10 @@
   "firmwareVersion": "4.5.80_0016.0017",
   "firmwareMD5": "445b34237472fdf7a69eaa9aa0b9d06f",
   "fileSize": 35492814,
-  "releaseNotes": "",
+  "releaseNotes": "Fixed known issues",
   "regions": [
-    "cn"
+    "cn",
+    "us"
   ],
-  "releaseDate": "2026-10-13"
+  "releaseDate": "2026-11-27"
 }

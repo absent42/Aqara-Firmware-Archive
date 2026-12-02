@@ -11,5 +11,5 @@ This product name covers more than one hardware model (region or revision varian
 ## [lumi.switch.aus001](lumi.switch.aus001/)
 
 - Regions: au, cn, us
-- Latest: au: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/), cn: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/), us: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/)
-- Versions: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/) (2025-12-22)
+- Latest: au: [0.0.0_2732](lumi.switch.aus001/0.0.0_2732/), cn: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/), us: [0.0.0_2732](lumi.switch.aus001/0.0.0_2732/)
+- Versions: [0.0.0_2327](lumi.switch.aus001/0.0.0_2327/) (2025-12-22), [0.0.0_2732](lumi.switch.aus001/0.0.0_2732/) (2026-11-27)

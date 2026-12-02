@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_6146",
+  "friendlyName": "LED Bulb T2 (E26, CCT)",
+  "firmwareVersion": "1.0.6.0",
+  "firmwareMD5": "c407e532071ffe077b26f4963a5d04d4",
+  "fileSize": 1113872,
+  "releaseNotes": "1. Fix known issues",
+  "regions": [
+    "au",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-11-27"
+}

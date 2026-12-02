@@ -5,8 +5,8 @@ This product name covers more than one hardware model (region or revision varian
 ## [aqara.matter.4447_6146](aqara.matter.4447_6146/)
 
 - Regions: au, cn, kr, us
-- Latest: au: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/), cn: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/), kr: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/), us: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/)
-- Versions: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/) (2024-11-27)
+- Latest: au: [1.0.6.0](aqara.matter.4447_6146/1.0.6.0/), cn: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/), kr: [1.0.6.0](aqara.matter.4447_6146/1.0.6.0/), us: [1.0.6.0](aqara.matter.4447_6146/1.0.6.0/)
+- Versions: [1.0.2.0](aqara.matter.4447_6146/1.0.2.0/) (2024-11-27), [1.0.6.0](aqara.matter.4447_6146/1.0.6.0/) (2026-11-27)
 
 ## [lumi.light.agl002](lumi.light.agl002/)
 

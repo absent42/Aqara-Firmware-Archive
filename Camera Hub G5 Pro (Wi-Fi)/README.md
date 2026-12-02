@@ -4,9 +4,9 @@ This product name covers more than one hardware model (region or revision varian
 
 ## [lumi.camera.agl003](lumi.camera.agl003/)
 
-- Regions: cn, us
-- Latest: cn: [4.5.80_0018.0017](lumi.camera.agl003/4.5.80_0018.0017/), us: [4.5.20_0012.0017](lumi.camera.agl003/4.5.20_0012.0017/)
-- Versions: [4.5.20_0012.0017](lumi.camera.agl003/4.5.20_0012.0017/) (2026-05-11), [4.5.30_0008.0017](lumi.camera.agl003/4.5.30_0008.0017/) (2026-06-12), [4.5.80_0016.0017](lumi.camera.agl003/4.5.80_0016.0017/) (2026-10-13), [4.5.80_0018.0017](lumi.camera.agl003/4.5.80_0018.0017/) (2026-10-23)
+- Regions: au, cn, us
+- Latest: au: [4.5.80_0018.0017](lumi.camera.agl003/4.5.80_0018.0017/), cn: [4.5.80_0018.0017](lumi.camera.agl003/4.5.80_0018.0017/), us: [4.5.80_0016.0017](lumi.camera.agl003/4.5.80_0016.0017/)
+- Versions: [4.5.20_0012.0017](lumi.camera.agl003/4.5.20_0012.0017/) (2026-05-11), [4.5.30_0008.0017](lumi.camera.agl003/4.5.30_0008.0017/) (2026-06-12), [4.5.80_0016.0017](lumi.camera.agl003/4.5.80_0016.0017/) (2026-11-27), [4.5.80_0018.0017](lumi.camera.agl003/4.5.80_0018.0017/) (2026-11-27)
 
 ## [lumi.camera.agl004](lumi.camera.agl004/)
 

@@ -1,0 +1,15 @@
+{
+  "model": "lumi.sensor_occupy.agl8",
+  "friendlyName": "Presence Multi-Sensor FP300",
+  "firmwareVersion": "0.0.0_6643",
+  "firmwareMD5": "18f9886e8937b122bd87716070f7266f",
+  "fileSize": 803146,
+  "releaseNotes": "1. Improved occupied/unoccupied response speed\n2. Improved PIR detection stability\n3. Optimized detection performance\n4. Fixed known issues",
+  "regions": [
+    "au",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-01"
+}

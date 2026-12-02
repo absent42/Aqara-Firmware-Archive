@@ -4,8 +4,8 @@ This product name covers more than one hardware model (region or revision varian
 
 ## [lumi.camera.acn003](lumi.camera.acn003/)
 
-- Regions: cn, us
-- Latest: cn: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/), us: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/)
+- Regions: au, cn, us
+- Latest: au: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/), cn: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/), us: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/)
 - Versions: [4.5.30_0004.0013](lumi.camera.acn003/4.5.30_0004.0013/) (2026-06-22)
 
 ## [lumi.camera.agl001](lumi.camera.agl001/)

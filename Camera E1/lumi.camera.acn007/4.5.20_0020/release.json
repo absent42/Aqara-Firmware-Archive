@@ -6,7 +6,9 @@
   "fileSize": 27699304,
   "releaseNotes": "1.Fix known bugs",
   "regions": [
-    "cn"
+    "au",
+    "cn",
+    "us"
   ],
-  "releaseDate": "2026-05-11"
+  "releaseDate": "2026-11-27"
 }

@@ -1,0 +1,13 @@
+{
+  "model": "lumi.switch.aus001",
+  "friendlyName": "Presence Switch H2 US (2 Buttons, 1 Channel)",
+  "firmwareVersion": "0.0.0_2732",
+  "firmwareMD5": "97f08961deb6e78b185ee183025fa965",
+  "fileSize": 757978,
+  "releaseNotes": "Fix known issues and optimize the user experience",
+  "regions": [
+    "au",
+    "us"
+  ],
+  "releaseDate": "2026-11-27"
+}

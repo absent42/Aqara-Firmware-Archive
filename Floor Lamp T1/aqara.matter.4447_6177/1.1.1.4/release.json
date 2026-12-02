@@ -4,7 +4,7 @@
   "firmwareVersion": "1.1.1.4",
   "firmwareMD5": "60c2ea3dbbe1e4674949155e852f3bca",
   "fileSize": 1389344,
-  "releaseNotes": "",
+  "releaseNotes": "1.Fix known bugs",
   "regions": [
     "au",
     "cn",

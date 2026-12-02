@@ -1,0 +1,16 @@
+{
+  "model": "lumi.models.4447_2096",
+  "friendlyName": "Home Guardian Hub M410",
+  "firmwareVersion": "4.5.70_0066",
+  "firmwareMD5": "1cfee8335e7527546881a544f15fe541",
+  "fileSize": 31242518,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-11-25"
+}

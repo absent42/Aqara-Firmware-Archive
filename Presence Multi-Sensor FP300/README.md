@@ -11,5 +11,5 @@ This product name covers more than one hardware model (region or revision varian
 ## [lumi.sensor_occupy.agl8](lumi.sensor_occupy.agl8/)
 
 - Regions: au, cn, eu, kr, ru, us
-- Latest: au: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), cn: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), eu: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), kr: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), ru: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), us: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/)
-- Versions: [0.0.0_5841](lumi.sensor_occupy.agl8/0.0.0_5841/) (2026-01-05), [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/) (2026-05-26)
+- Latest: au: [0.0.0_6643](lumi.sensor_occupy.agl8/0.0.0_6643/), cn: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), eu: [0.0.0_6643](lumi.sensor_occupy.agl8/0.0.0_6643/), kr: [0.0.0_6643](lumi.sensor_occupy.agl8/0.0.0_6643/), ru: [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/), us: [0.0.0_6643](lumi.sensor_occupy.agl8/0.0.0_6643/)
+- Versions: [0.0.0_5841](lumi.sensor_occupy.agl8/0.0.0_5841/) (2026-01-05), [0.0.0_6542](lumi.sensor_occupy.agl8/0.0.0_6542/) (2026-05-26), [0.0.0_6643](lumi.sensor_occupy.agl8/0.0.0_6643/) (2026-12-01)

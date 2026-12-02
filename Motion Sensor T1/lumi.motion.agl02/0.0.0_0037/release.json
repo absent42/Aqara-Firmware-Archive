@@ -1,0 +1,12 @@
+{
+  "model": "lumi.motion.agl02",
+  "friendlyName": "Motion Sensor T1",
+  "firmwareVersion": "0.0.0_0037",
+  "firmwareMD5": "76e9d5b13e5074eb98d2c1175b78d49c",
+  "fileSize": 215918,
+  "releaseNotes": "1.Optimize device access experience\n2.Fix known bugs",
+  "regions": [
+    "au"
+  ],
+  "releaseDate": "2026-11-27"
+}

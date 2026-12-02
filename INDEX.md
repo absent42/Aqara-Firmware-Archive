@@ -10,7 +10,7 @@
 | [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/) | lumi.models.4447_12324 | au, cn, eu, kr, ru, us |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/) | lumi.camera.acn003, lumi.camera.agl001 | au, cn, eu, kr, ru, us |
 | [Camera Hub G350](Camera%20Hub%20G350/) | lumi.camera.agl010 | au, cn, eu, kr, ru, us |
-| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/) | lumi.camera.acn009 | cn, us |
+| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/) | lumi.camera.acn009 | au, cn, us |
 | [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/) | lumi.camera.acn010 | au, cn, eu, kr, ru, us |
 | [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/) | lumi.camera.agl003, lumi.camera.agl004 | au, cn, eu, kr, ru, us |
 | [Camera Hub G520](Camera%20Hub%20G520/) | lumi.models.4447_12321 | au, cn, eu, kr, ru, us |
@@ -54,7 +54,7 @@
 | [Hub M2 2022](Hub%20M2%202022/) | lumi.gateway.iragl8 | cn, us |
 | [Hub M200](Hub%20M200/) | lumi.gateway.agl011 | au, cn, eu, kr, ru, us |
 | [Hub M3](Hub%20M3/) | lumi.gateway.acn012, lumi.gateway.agl004 | au, cn, eu, kr, ru, us |
-| [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/) | lumi.bhf_light.acn001 | cn, kr, us |
+| [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/) | lumi.bhf_light.acn001 | au, cn, kr, us |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/) | lumi.light.acn014 | au, cn, eu, kr, ru, us |
 | [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/) | lumi.models.4447_6218 | au, cn, eu, kr, ru, us |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/) | aqara.matter.4447_6184, lumi.models.4447_6219 | au, cn, eu, kr, ru, us |
@@ -71,7 +71,7 @@
 | [LED Strip T1](LED%20Strip%20T1/) | lumi.light.acn132 | au, cn, eu, kr, ru, us |
 | [LED Strip T2](LED%20Strip%20T2/) | aqara.matter.4447_6183, lumi.models.4447_6212 | au, cn, eu, kr, ru, us |
 | [Light Art Skylight H1](Light%20Art%20Skylight%20H1/) | lumi.light.acn015 | cn |
-| [Light Detection Sensor T1](Light%20Detection%20Sensor%20T1/) | lumi.sen_ill.agl01 | cn |
+| [Light Detection Sensor T1](Light%20Detection%20Sensor%20T1/) | lumi.sen_ill.agl01 | au, cn |
 | [Light Switch H2 EU (2 Buttons, 1 Channel)](Light%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/) | lumi.switch.agl009 | au, eu, us |
 | [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/) | aqara.matter.4447_4105, lumi.switch.agl010 | au, eu, us |
 | [Light Switch H2 JP (2 Buttons, 1 Channel)](Light%20Switch%20H2%20JP%20%282%20Buttons%2C%201%20Channel%29/) | aqara.matter.4447_4270, lumi.switch.agl031 | au, us |
@@ -87,7 +87,7 @@
 | [Motion Sensor E1](Motion%20Sensor%20E1/) | lumi.motion.acn001 | cn |
 | [Motion Sensor L](Motion%20Sensor%20L/) | lumi.motion.jcn001 | cn |
 | [Motion Sensor P1](Motion%20Sensor%20P1/) | lumi.motion.ac02 | au, cn, eu, kr, ru, us |
-| [Motion Sensor T1](Motion%20Sensor%20T1/) | lumi.motion.agl02 | cn, eu, kr, ru, us |
+| [Motion Sensor T1](Motion%20Sensor%20T1/) | lumi.motion.agl02 | au, cn, eu, kr, ru, us |
 | [Multi-State Sensor P100](Multi-State%20Sensor%20P100/) | aqara.matter.4447_8203, lumi.vibration.agl002 | au, cn, eu, kr, ru, us |
 | [Nebula H1/Yunxi D1S/Yunyao Z1S Ceiling Light](Nebula%20H1-Yunxi%20D1S-Yunyao%20Z1S%20Ceiling%20Light/) | lumi.light.acn033 | au, cn, eu, ru, us |
 | [Organ smart Curtain Controller C4](Organ%20smart%20Curtain%20Controller%20C4/) | lumi.curtain.acn010 | cn |
@@ -229,7 +229,7 @@
 | [Track/Rail Light V1](Track-Rail%20Light%20V1/) | lumi.light.acn037 | au, cn, eu, us |
 | [Track/rail Light H1 Pro](Track-rail%20Light%20H1%20Pro/) | lumi.light.acn006 | au, cn, eu, kr, ru, us |
 | [Universal Sky Mirror Ceiling Light V1](Universal%20Sky%20Mirror%20Ceiling%20Light%20V1/) | lumi.light.acn041 | au, cn, eu, us |
-| [VRF Controller T1/Lite](VRF%20Controller%20T1-Lite/) | aqara.airrtc.ecn001 | cn |
+| [VRF Controller T1/Lite](VRF%20Controller%20T1-Lite/) | aqara.airrtc.ecn001 | au, cn |
 | [Valve Controller T1](Valve%20Controller%20T1/) | lumi.valve.agl001 | au, cn, eu, kr, ru, us |
 | [Vibration Sensor T1](Vibration%20Sensor%20T1/) | lumi.vibration.agl01 | cn |
 | [Voice Mate H1](Voice%20Mate%20H1/) | aqara.matter.4447_16386 | au, cn, eu, kr, ru, us |
