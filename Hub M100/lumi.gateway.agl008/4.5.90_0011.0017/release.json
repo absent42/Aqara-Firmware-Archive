@@ -6,8 +6,10 @@
   "fileSize": 21022824,
   "releaseNotes": "Fix known issues, enhance system stability",
   "regions": [
+    "au",
     "eu",
+    "kr",
     "us"
   ],
-  "releaseDate": "2026-11-27"
+  "releaseDate": "2026-12-07"
 }

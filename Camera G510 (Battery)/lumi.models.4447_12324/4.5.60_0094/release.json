@@ -1,0 +1,16 @@
+{
+  "model": "lumi.models.4447_12324",
+  "friendlyName": "Camera G510 (Battery)",
+  "firmwareVersion": "4.5.60_0094",
+  "firmwareMD5": "3346dd4649ee78569dd48bc21514f2f7",
+  "fileSize": 33024104,
+  "releaseNotes": "Fixed known issues",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-10"
+}

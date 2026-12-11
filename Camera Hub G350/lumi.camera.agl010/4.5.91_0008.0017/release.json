@@ -1,0 +1,16 @@
+{
+  "model": "lumi.camera.agl010",
+  "friendlyName": "Camera Hub G350",
+  "firmwareVersion": "4.5.91_0008.0017",
+  "firmwareMD5": "0a17d4d59b4975355d2988d5810c5af8",
+  "fileSize": 34068584,
+  "releaseNotes": "1. Fixed an issue where cloud recording through certain third-party ecosystems connected via Matter would experience data congestion, resulting in recording failures\n2. Updated the Hub code to fix connection and usage issues with certain child devices\n3. Added support for the Onvif protocol",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-11"
+}

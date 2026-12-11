@@ -1,0 +1,16 @@
+{
+  "model": "aqara.matter.4447_8201",
+  "friendlyName": "Spatial Multi-Sensor FP400",
+  "firmwareVersion": "1.2.0.6",
+  "firmwareMD5": "1d6604ddf43fcaba3313254869b16911",
+  "fileSize": 2485836,
+  "releaseNotes": "1. Added the Single press reverse lookup Hub feature; the Hub emits a prompt sound when triggered\n2. Added support for reading and writing the radar private protocol",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-07"
+}

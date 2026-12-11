@@ -1,0 +1,12 @@
+{
+  "model": "lumi.camera.acn007",
+  "friendlyName": "Camera E1",
+  "firmwareVersion": "4.5.20_0022",
+  "firmwareMD5": "1fa3232f3b4fe7c84e556d99a5477c45",
+  "fileSize": 32348264,
+  "releaseNotes": "Fixed an issue where privacy masking areas could still trigger visual AI detection events",
+  "regions": [
+    "cn"
+  ],
+  "releaseDate": "2026-12-11"
+}

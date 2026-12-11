@@ -1,0 +1,12 @@
+{
+  "model": "lumi.controller.a4acn1",
+  "friendlyName": "MagicPad S1",
+  "firmwareVersion": "4.5.80_0012.0013",
+  "firmwareMD5": "63153dddaae5f0ab0806c59d61e4ac0a",
+  "fileSize": 422097940,
+  "releaseNotes": "1.Fix known issues and optimize user experience.",
+  "regions": [
+    "cn"
+  ],
+  "releaseDate": "2026-12-11"
+}

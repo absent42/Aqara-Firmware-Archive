@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_4101",
+  "friendlyName": "Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)",
+  "firmwareVersion": "1.1.3.0",
+  "firmwareMD5": "0cd9a70e825c115ebbe80e475355e928",
+  "fileSize": 1121724,
+  "releaseNotes": "Fix known issues and optimize the user experience",
+  "regions": [
+    "au",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-07"
+}

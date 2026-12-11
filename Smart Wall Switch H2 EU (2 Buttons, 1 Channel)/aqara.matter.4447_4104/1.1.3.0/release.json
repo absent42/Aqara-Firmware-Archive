@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_4104",
+  "friendlyName": "Smart Wall Switch H2 EU (2 Buttons, 1 Channel)",
+  "firmwareVersion": "1.1.3.0",
+  "firmwareMD5": "bb802d4ed65a41d9d6b3ad48fcfc15b8",
+  "fileSize": 1121724,
+  "releaseNotes": "Fix known issues and optimize the user experience",
+  "regions": [
+    "au",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-08"
+}

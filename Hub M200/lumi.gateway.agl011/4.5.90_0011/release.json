@@ -6,9 +6,11 @@
   "fileSize": 21012584,
   "releaseNotes": "1. Optimized device-related functions 2. Fixed known issues",
   "regions": [
+    "au",
     "cn",
     "eu",
+    "kr",
     "us"
   ],
-  "releaseDate": "2026-12-02"
+  "releaseDate": "2026-12-03"
 }

@@ -4,18 +4,18 @@
 
 | Device | Model | Version | Released |
 | --- | --- | --- | --- |
-| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0020/) | lumi.camera.acn006 | 4.5.20_0020 | 2026-05-11 |
+| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0022/) | lumi.camera.acn006 | 4.5.20_0022 | 2026-12-11 |
 | [Camera E1](Camera%20E1/lumi.camera.acn007/4.5.20_0020/) | lumi.camera.acn007 | 4.5.20_0020 | 2026-11-27 |
 | [Camera G100](Camera%20G100/lumi.camera.acn016/4.5.45_0004/) | lumi.camera.acn016 | 4.5.45_0004 | 2026-11-27 |
 | [Camera G100](Camera%20G100/lumi.camera.agl005/4.5.45_0004/) | lumi.camera.agl005 | 4.5.45_0004 | 2026-05-29 |
-| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0086/) | lumi.models.4447_12324 | 4.5.60_0086 | 2026-11-09 |
+| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0094/) | lumi.models.4447_12324 | 4.5.60_0094 | 2026-12-10 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.acn003/4.5.30_0004.0013/) | lumi.camera.acn003 | 4.5.30_0004.0013 | 2026-06-22 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.agl001/4.5.30_0004.0013/) | lumi.camera.agl001 | 4.5.30_0004.0013 | 2026-06-22 |
-| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.90_0002.0017/) | lumi.camera.agl010 | 4.5.90_0002.0017 | 2026-11-23 |
-| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.80_0018.0017/) | lumi.camera.acn009 | 4.5.80_0018.0017 | 2026-11-27 |
-| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.80_0018.0017/) | lumi.camera.acn010 | 4.5.80_0018.0017 | 2026-10-23 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.80_0018.0017/) | lumi.camera.agl003 | 4.5.80_0018.0017 | 2026-11-27 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.80_0018.0017/) | lumi.camera.agl004 | 4.5.80_0018.0017 | 2026-10-23 |
+| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.91_0008.0017/) | lumi.camera.agl010 | 4.5.91_0008.0017 | 2026-12-11 |
+| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.90_0008.0017/) | lumi.camera.acn009 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.90_0008.0017/) | lumi.camera.acn010 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.90_0008.0017/) | lumi.camera.agl003 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.90_0008.0017/) | lumi.camera.agl004 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G520](Camera%20Hub%20G520/lumi.models.4447_12321/4.5.84_0008.0017/) | lumi.models.4447_12321 | 4.5.84_0008.0017 | 2026-11-06 |
 | [Canon Smart Wall Switch Z1(Double Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Double%20Rocker%29/lumi.switch.acn049/0.0.0_0031/) | lumi.switch.acn049 | 0.0.0_0031 | 2024-01-23 |
 | [Canon Smart Wall Switch Z1(Quadruple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Quadruple%20Rocker%29/lumi.switch.acn055/0.0.0_0031/) | lumi.switch.acn055 | 0.0.0_0031 | 2024-01-23 |
@@ -45,17 +45,17 @@
 | [Floor Lamp T1](Floor%20Lamp%20T1/aqara.matter.4447_6177/1.1.1.4/) | aqara.matter.4447_6177 | 1.1.1.4 | 2026-11-20 |
 | [Floor Lamp T1](Floor%20Lamp%20T1/lumi.models.4447_6207/0036/) | lumi.models.4447_6207 | 0036 | 2026-11-16 |
 | [Home Guardian Hub M410](Home%20Guardian%20Hub%20M410/lumi.models.4447_2096/4.5.70_0066/) | lumi.models.4447_2096 | 4.5.70_0066 | 2026-11-25 |
-| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.80_0007.0017/) | lumi.gateway.agl008 | 4.5.80_0007.0017 | 2026-09-28 |
+| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-12-07 |
 | [Hub M1S Gen 2](Hub%20M1S%20Gen%202/lumi.gateway.agl002/4.5.30_0013.0013/) | lumi.gateway.agl002 | 4.5.30_0013.0013 | 2026-03-03 |
 | [Hub M2](Hub%20M2/lumi.gateway.agl001/4.5.60_0027.0654/) | lumi.gateway.agl001 | 4.5.60_0027.0654 | 2026-09-10 |
-| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.80_0007/) | lumi.gateway.agl011 | 4.5.80_0007 | 2026-09-28 |
+| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-03 |
 | [Hub M3](Hub%20M3/lumi.gateway.agl004/4.5.90_0011/) | lumi.gateway.agl004 | 4.5.90_0011 | 2026-11-26 |
 | [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/lumi.bhf_light.acn001/0.0.7_0735/) | lumi.bhf_light.acn001 | 0.0.7_0735 | 2026-11-24 |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/lumi.light.acn014/0.0.0_0040/) | lumi.light.acn014 | 0.0.0_0040 | 2024-01-03 |
-| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0016/) | lumi.models.4447_6218 | 0016 | 2026-11-17 |
+| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0017/) | lumi.models.4447_6218 | 0017 | 2026-12-03 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/aqara.matter.4447_6184/1.0.6.2/) | aqara.matter.4447_6184 | 1.0.6.2 | 2026-11-23 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/lumi.models.4447_6219/0016/) | lumi.models.4447_6219 | 0016 | 2026-11-17 |
-| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.6.3/) | aqara.matter.4447_6182 | 1.0.6.3 | 2026-11-23 |
+| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.7.2/) | aqara.matter.4447_6182 | 1.0.7.2 | 2026-12-03 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/aqara.matter.4447_6146/1.0.6.0/) | aqara.matter.4447_6146 | 1.0.6.0 | 2026-11-27 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/lumi.light.agl002/0.0.0_0031/) | lumi.light.agl002 | 0.0.0_0031 | 2026-05-18 |
 | [LED Bulb T2 (E26, RGB CCT)](LED%20Bulb%20T2%20%28E26%2C%20RGB%20CCT%29/aqara.matter.4447_6145/1.0.2.0/) | aqara.matter.4447_6145 | 1.0.2.0 | 2024-11-27 |
@@ -78,17 +78,17 @@
 | [LED Strip T2](LED%20Strip%20T2/lumi.models.4447_6212/0036/) | lumi.models.4447_6212 | 0036 | 2026-11-30 |
 | [Light Detection Sensor T1](Light%20Detection%20Sensor%20T1/lumi.sen_ill.agl01/0.0.0_0031/) | lumi.sen_ill.agl01 | 0.0.0_0031 | 2026-11-27 |
 | [Light Switch H2 EU (2 Buttons, 1 Channel)](Light%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl009/0.0.0_2226/) | lumi.switch.agl009 | 0.0.0_2226 | 2025-11-18 |
-| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.0.1.0/) | aqara.matter.4447_4105 | 1.0.1.0 | 2025-06-03 |
+| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.1.3.0/) | aqara.matter.4447_4105 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/lumi.switch.agl010/0.0.0_2226/) | lumi.switch.agl010 | 0.0.0_2226 | 2025-11-18 |
 | [Light Switch H2 JP (2 Buttons, 1 Channel)](Light%20Switch%20H2%20JP%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4270/1.1.1.4/) | aqara.matter.4447_4270 | 1.1.1.4 | 2026-05-13 |
 | [Light Switch H2 JP (2 Buttons, 1 Channel)](Light%20Switch%20H2%20JP%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl031/0.0.0_2531/) | lumi.switch.agl031 | 0.0.0_2531 | 2026-05-13 |
 | [Light Switch H2 JP (4 Buttons, 2 Channels)](Light%20Switch%20H2%20JP%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4271/1.1.1.4/) | aqara.matter.4447_4271 | 1.1.1.4 | 2026-05-13 |
 | [Light Switch H2 JP (4 Buttons, 2 Channels)](Light%20Switch%20H2%20JP%20%284%20Buttons%2C%202%20Channels%29/lumi.switch.agl032/0.0.0_2531/) | lumi.switch.agl032 | 0.0.0_2531 | 2026-05-13 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.0.3.0/) | aqara.matter.4447_4099 | 1.0.3.0 | 2025-09-23 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.1.3.0/) | aqara.matter.4447_4099 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl004/0.0.0_2732/) | lumi.switch.agl004 | 0.0.0_2732 | 2026-11-30 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.0.3.0/) | aqara.matter.4447_4100 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.1.3.0/) | aqara.matter.4447_4100 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/lumi.switch.agl005/0.0.0_2327/) | lumi.switch.agl005 | 0.0.0_2327 | 2025-12-04 |
-| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.0.3.0/) | aqara.matter.4447_4101 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.1.3.0/) | aqara.matter.4447_4101 | 1.1.3.0 | 2026-12-07 |
 | [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/lumi.switch.agl006/0.0.0_2327/) | lumi.switch.agl006 | 0.0.0_2327 | 2025-10-28 |
 | [Magic Switch S1E](Magic%20Switch%20S1E/lumi.switch.acn032/2.2.2_0006.0000/) | lumi.switch.acn032 | 2.2.2_0006.0000 | 2026-06-15 |
 | [MagicPad/Panel Hub S1 Plus](MagicPad-Panel%20Hub%20S1%20Plus/lumi.switch.agl003/4.5.80_0016.0017/) | lumi.switch.agl003 | 4.5.80_0016.0017 | 2026-10-30 |
@@ -120,7 +120,7 @@
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/aqara.matter.4447_4162/0.0.6.0/) | aqara.matter.4447_4162 | 0.0.6.0 | 2026-03-25 |
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/lumi.plug.aeu009/0.0.0_0021/) | lumi.plug.aeu009 | 0.0.0_0021 | 2026-03-25 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6643/) | lumi.sensor_occupy.agl8 | 0.0.0_6643 | 2026-12-01 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
 | [Presence Sensor FP1E](Presence%20Sensor%20FP1E/lumi.sensor_occupy.agl1/0.0.0_0035/) | lumi.sensor_occupy.agl1 | 0.0.0_0035 | 2026-08-19 |
 | [Presence Sensor FP2](Presence%20Sensor%20FP2/lumi.motion.agl001/1.3.6_0003/) | lumi.motion.agl001 | 1.3.6_0003 | 2026-05-14 |
@@ -166,16 +166,16 @@
 | [Smart Wall Switch H1 (With Neutral, Triple Rocker)](Smart%20Wall%20Switch%20H1%20%28With%20Neutral%2C%20Triple%20Rocker%29/lumi.switch.n3acn1/15/) | lumi.switch.n3acn1 | 15 | 2024-07-26 |
 | [Smart Wall Switch H1 EU (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20H1%20EU%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.n2aeu1/0.0.0_1125/) | lumi.switch.n2aeu1 | 0.0.0_1125 | 2024-11-08 |
 | [Smart Wall Switch H1 EU (With Neutral, Single Rocker)](Smart%20Wall%20Switch%20H1%20EU%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.n1aeu1/0.0.0_1125/) | lumi.switch.n1aeu1 | 0.0.0_1125 | 2024-11-08 |
-| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.0.1.0/) | aqara.matter.4447_4104 | 1.0.1.0 | 2025-06-03 |
+| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.1.3.0/) | aqara.matter.4447_4104 | 1.1.3.0 | 2026-12-08 |
 | [Smart Wall Switch T1 (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20T1%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.b2nacn01/0.0.0_0028/) | lumi.switch.b2nacn01 | 0.0.0_0028 | 2024-08-26 |
 | [Smart Wall Switch T1 (With Neutral, Single Rocker)](Smart%20Wall%20Switch%20T1%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.b1nacn01/0.0.0_0028/) | lumi.switch.b1nacn01 | 0.0.0_0028 | 2024-08-26 |
 | [Smart door lock A100 (International version)](Smart%20door%20lock%20A100%20%28International%20version%29/aqara.lock.agl002/3.0.0_0046/) | aqara.lock.agl002 | 3.0.0_0046 | 2026-01-26 |
 | [Smart wall switch Z1 Pro (double-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28double-button%20version%29/lumi.switch.acn057/0.0.0_0040/) | lumi.switch.acn057 | 0.0.0_0040 | 2025-08-29 |
-| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0040/) | lumi.switch.acn059 | 0.0.0_0040 | 2025-08-29 |
+| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0047/) | lumi.switch.acn059 | 0.0.0_0047 | 2026-12-07 |
 | [Smart wall switch Z1 Pro (single button version)](Smart%20wall%20switch%20Z1%20Pro%20%28single%20button%20version%29/lumi.switch.acn056/0.0.0_0040/) | lumi.switch.acn056 | 0.0.0_0040 | 2025-08-29 |
-| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0040/) | lumi.switch.acn058 | 0.0.0_0040 | 2025-08-29 |
+| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0047/) | lumi.switch.acn058 | 0.0.0_0047 | 2026-12-07 |
 | [Smoke Detector](Smoke%20Detector/lumi.sensor_smoke.acn03/0.0.0_0017/) | lumi.sensor_smoke.acn03 | 0.0.0_0017 | 2023-03-09 |
-| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.0/) | aqara.matter.4447_8201 | 1.2.0.0 | 2026-10-19 |
+| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.6/) | aqara.matter.4447_8201 | 1.2.0.6 | 2026-12-07 |
 | [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/lumi.models.4447_8295/0063/) | lumi.models.4447_8295 | 0063 | 2026-10-29 |
 | [Spotlight T2 (15°)](Spotlight%20T2%20%2815%C2%B0%29/lumi.light.acn023/0.0.0_0041/) | lumi.light.acn023 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (24°)](Spotlight%20T2%20%2824%C2%B0%29/lumi.light.acn024/0.0.0_0041/) | lumi.light.acn024 | 0.0.0_0041 | 2024-01-03 |
@@ -183,7 +183,7 @@
 | [Spotlight V1](Spotlight%20V1/lumi.light.acn036/0.0.0_0028/) | lumi.light.acn036 | 0.0.0_0028 | 2026-04-09 |
 | [TVOC Air Quality Monitor](TVOC%20Air%20Quality%20Monitor/lumi.airmonitor.acn01/0.0.0_0029/) | lumi.airmonitor.acn01 | 0.0.0_0029 | 2022-03-31 |
 | [Thermostat W400 (FCU)](Thermostat%20W400%20%28FCU%29/lumi.airrtc.acn003/1.3.0_0000/) | lumi.airrtc.acn003 | 1.3.0_0000 | 2026-12-01 |
-| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.3.0_0000/) | lumi.airrtc.acn002 | 1.3.0_0000 | 2026-12-01 |
+| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.2.9_0002/) | lumi.airrtc.acn002 | 1.2.9_0002 | 2026-06-30 |
 | [Touchscreen Dial V1](Touchscreen%20Dial%20V1/lumi.switch.acn053/1.2.4_0018/) | lumi.switch.acn053 | 1.2.4_0018 | 2026-09-21 |
 | [Touchscreen Switch S100 US](Touchscreen%20Switch%20S100%20US/aqara.matter.4447_4145/1.0.3.0/) | aqara.matter.4447_4145 | 1.0.3.0 | 2026-03-02 |
 | [Track/Rail Light V1](Track-Rail%20Light%20V1/lumi.light.acn037/0.0.0_0024/) | lumi.light.acn037 | 0.0.0_0024 | 2025-07-29 |
@@ -201,22 +201,22 @@
 | [Wall Switch H1 (With Neutral, Single Rocker)](Wall%20Switch%20H1%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.n1acn1/15/) | lumi.switch.n1acn1 | 15 | 2024-07-26 |
 | [Wall Switch T1 (With Neutral, Three Rocker)](Wall%20Switch%20T1%20%28With%20Neutral%2C%20Three%20Rocker%29/lumi.switch.b3n01/0.0.0_0028/) | lumi.switch.b3n01 | 0.0.0_0028 | 2024-08-26 |
 
-## cn (233 current firmwares)
+## cn (234 current firmwares)
 
 | Device | Model | Version | Released |
 | --- | --- | --- | --- |
 | [Air Quality Monitor S1](Air%20Quality%20Monitor%20S1/lumi.airm.fhac01/0.0.0_0026/) | lumi.airm.fhac01 | 0.0.0_0026 | 2022-09-21 |
 | [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0020/) | lumi.camera.acn006 | 4.5.20_0020 | 2026-05-11 |
-| [Camera E1](Camera%20E1/lumi.camera.acn007/4.5.20_0020/) | lumi.camera.acn007 | 4.5.20_0020 | 2026-11-27 |
+| [Camera E1](Camera%20E1/lumi.camera.acn007/4.5.20_0022/) | lumi.camera.acn007 | 4.5.20_0022 | 2026-12-11 |
 | [Camera G100](Camera%20G100/lumi.camera.acn016/4.5.45_0004/) | lumi.camera.acn016 | 4.5.45_0004 | 2026-11-27 |
 | [Camera G100](Camera%20G100/lumi.camera.agl005/4.5.45_0004/) | lumi.camera.agl005 | 4.5.45_0004 | 2026-05-29 |
-| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0086/) | lumi.models.4447_12324 | 4.5.60_0086 | 2026-11-09 |
+| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0094/) | lumi.models.4447_12324 | 4.5.60_0094 | 2026-12-10 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.acn003/4.5.30_0004.0013/) | lumi.camera.acn003 | 4.5.30_0004.0013 | 2026-06-22 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.agl001/4.5.30_0004.0013/) | lumi.camera.agl001 | 4.5.30_0004.0013 | 2026-06-22 |
-| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.90_0002.0017/) | lumi.camera.agl010 | 4.5.90_0002.0017 | 2026-11-23 |
-| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.80_0018.0017/) | lumi.camera.acn009 | 4.5.80_0018.0017 | 2026-11-27 |
+| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.91_0008.0017/) | lumi.camera.agl010 | 4.5.91_0008.0017 | 2026-12-11 |
+| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.90_0008.0017/) | lumi.camera.acn009 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.30_0008.0017/) | lumi.camera.acn010 | 4.5.30_0008.0017 | 2026-06-12 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.80_0018.0017/) | lumi.camera.agl003 | 4.5.80_0018.0017 | 2026-11-27 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.90_0008.0017/) | lumi.camera.agl003 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.30_0008.0017/) | lumi.camera.agl004 | 4.5.30_0008.0017 | 2026-06-12 |
 | [Camera Hub G520](Camera%20Hub%20G520/lumi.models.4447_12321/4.5.84_0004.0017/) | lumi.models.4447_12321 | 4.5.84_0004.0017 | 2026-10-21 |
 | [Camera T1](Camera%20T1/aqara.camera.acn002/5.3.2_230106/) | aqara.camera.acn002 | 5.3.2_230106 | 2023-03-23 |
@@ -261,15 +261,15 @@
 | [Hub M1S series 2](Hub%20M1S%20series%202/lumi.gateway.acn008/4.5.30_0013.0013/) | lumi.gateway.acn008 | 4.5.30_0013.0013 | 2026-02-25 |
 | [Hub M2](Hub%20M2/lumi.gateway.agl001/4.5.30_0013.0654/) | lumi.gateway.agl001 | 4.5.30_0013.0654 | 2026-03-03 |
 | [Hub M2 2022](Hub%20M2%202022/lumi.gateway.iragl8/4.5.60_0025.0013/) | lumi.gateway.iragl8 | 4.5.60_0025.0013 | 2026-08-06 |
-| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-02 |
+| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-03 |
 | [Hub M3](Hub%20M3/lumi.gateway.acn012/4.5.90_0011/) | lumi.gateway.acn012 | 4.5.90_0011 | 2026-11-23 |
 | [Hub M3](Hub%20M3/lumi.gateway.agl004/4.5.60_0017/) | lumi.gateway.agl004 | 4.5.60_0017 | 2026-07-07 |
 | [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/lumi.bhf_light.acn001/0.0.7_0735/) | lumi.bhf_light.acn001 | 0.0.7_0735 | 2026-11-24 |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/lumi.light.acn014/0.0.0_0040/) | lumi.light.acn014 | 0.0.0_0040 | 2024-01-03 |
-| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0016/) | lumi.models.4447_6218 | 0016 | 2026-11-17 |
+| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0017/) | lumi.models.4447_6218 | 0017 | 2026-12-03 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/aqara.matter.4447_6184/1.0.6.2/) | aqara.matter.4447_6184 | 1.0.6.2 | 2026-11-23 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/lumi.models.4447_6219/0016/) | lumi.models.4447_6219 | 0016 | 2026-11-17 |
-| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.6.3/) | aqara.matter.4447_6182 | 1.0.6.3 | 2026-11-23 |
+| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.7.2/) | aqara.matter.4447_6182 | 1.0.7.2 | 2026-12-03 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/aqara.matter.4447_6146/1.0.2.0/) | aqara.matter.4447_6146 | 1.0.2.0 | 2024-11-27 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/lumi.light.agl002/0.0.0_0031/) | lumi.light.agl002 | 0.0.0_0031 | 2026-05-18 |
 | [LED Bulb T2 (E26, RGB CCT)](LED%20Bulb%20T2%20%28E26%2C%20RGB%20CCT%29/aqara.matter.4447_6145/1.0.2.0/) | aqara.matter.4447_6145 | 1.0.2.0 | 2024-11-27 |
@@ -289,7 +289,7 @@
 | [Light Art Skylight H1](Light%20Art%20Skylight%20H1/lumi.light.acn015/0.0.0_0024/) | lumi.light.acn015 | 0.0.0_0024 | 2023-03-13 |
 | [Light Detection Sensor T1](Light%20Detection%20Sensor%20T1/lumi.sen_ill.agl01/0.0.0_0027/) | lumi.sen_ill.agl01 | 0.0.0_0027 | 2023-01-31 |
 | [Magic Switch S1E](Magic%20Switch%20S1E/lumi.switch.acn032/2.2.2_0006.0000/) | lumi.switch.acn032 | 2.2.2_0006.0000 | 2026-06-15 |
-| [MagicPad S1](MagicPad%20S1/lumi.controller.a4acn1/4.5.80_0008.0013/) | lumi.controller.a4acn1 | 4.5.80_0008.0013 | 2026-10-12 |
+| [MagicPad S1](MagicPad%20S1/lumi.controller.a4acn1/4.5.80_0012.0013/) | lumi.controller.a4acn1 | 4.5.80_0012.0013 | 2026-12-11 |
 | [MagicPad S1 Pro](MagicPad%20S1%20Pro/lumi.controller.acn002/4.1.2_0018.0000/) | lumi.controller.acn002 | 4.1.2_0018.0000 | 2026-03-11 |
 | [MagicPad S1 Pro Base](MagicPad%20S1%20Pro%20Base/lumi.switch.acn022/0.0.0_0024/) | lumi.switch.acn022 | 0.0.0_0024 | 2022-06-13 |
 | [MagicPad/Panel Hub S1 Plus](MagicPad-Panel%20Hub%20S1%20Plus/lumi.switch.acn034/4.5.40_0011.0017/) | lumi.switch.acn034 | 4.5.40_0011.0017 | 2026-05-19 |
@@ -305,13 +305,14 @@
 | [Outdoor String Lights H1](Outdoor%20String%20Lights%20H1/aqara.matter.4447_6173/1.0.6.0/) | aqara.matter.4447_6173 | 1.0.6.0 | 2026-08-13 |
 | [Outdoor String Lights H1](Outdoor%20String%20Lights%20H1/lumi.models.4447_6205/0028/) | lumi.models.4447_6205 | 0028 | 2026-08-13 |
 | [Panel Hub AX100S](Panel%20Hub%20AX100S/lumi.gateway.agl015/4.5.80_0000/) | lumi.gateway.agl015 | 4.5.80_0000 | 2026-11-16 |
+| [Panel Hub AX150S](Panel%20Hub%20AX150S/lumi.models.4447_2094/4.5.92_0510/) | lumi.models.4447_2094 | 4.5.92_0510 | 2026-12-08 |
 | [Panel Switch S100](Panel%20Switch%20S100/lumi.switch.acn066/1.2.0_0005/) | lumi.switch.acn066 | 1.2.0_0005 | 2026-10-08 |
 | [Pastel Spectrum Downlight Spotlight H1](Pastel%20Spectrum%20Downlight%20Spotlight%20H1/aqara.matter.4447_6179/1.0.0.2/) | aqara.matter.4447_6179 | 1.0.0.2 | 2026-08-03 |
 | [Pastel Spectrum Downlight Spotlight H1](Pastel%20Spectrum%20Downlight%20Spotlight%20H1/lumi.models.4447_6208/0016/) | lumi.models.4447_6208 | 0016 | 2026-08-25 |
 | [Permanent Outdoor Lights H1](Permanent%20Outdoor%20Lights%20H1/aqara.matter.4447_6175/1.0.6.0/) | aqara.matter.4447_6175 | 1.0.6.0 | 2026-08-13 |
 | [Permanent Outdoor Lights H1](Permanent%20Outdoor%20Lights%20H1/lumi.models.4447_6206/0030/) | lumi.models.4447_6206 | 0030 | 2026-08-13 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-05-26 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Multi-Sensor FP310](Presence%20Multi-Sensor%20FP310/aqara.matter.4447_8206/1.0.6.0/) | aqara.matter.4447_8206 | 1.0.6.0 | 2026-10-09 |
 | [Presence Multi-Sensor FP310](Presence%20Multi-Sensor%20FP310/lumi.sensor_occupy.acn1/0.0.0_0028/) | lumi.sensor_occupy.acn1 | 0.0.0_0028 | 2026-10-26 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
@@ -394,13 +395,13 @@
 | [Smart wall switch Q1 (four-button version)](Smart%20wall%20switch%20Q1%20%28four-button%20version%29/lumi.switch.acn065/0.0.0_0041/) | lumi.switch.acn065 | 0.0.0_0041 | 2025-08-14 |
 | [Smart wall switch Q1 (single-button version)](Smart%20wall%20switch%20Q1%20%28single-button%20version%29/lumi.switch.acn062/0.0.0_0041/) | lumi.switch.acn062 | 0.0.0_0041 | 2025-08-14 |
 | [Smart wall switch Z1 Pro (double-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28double-button%20version%29/lumi.switch.acn057/0.0.0_0047/) | lumi.switch.acn057 | 0.0.0_0047 | 2026-11-18 |
-| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0047/) | lumi.switch.acn059 | 0.0.0_0047 | 2026-11-18 |
+| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0047/) | lumi.switch.acn059 | 0.0.0_0047 | 2026-12-07 |
 | [Smart wall switch Z1 Pro (single button version)](Smart%20wall%20switch%20Z1%20Pro%20%28single%20button%20version%29/lumi.switch.acn056/0.0.0_0047/) | lumi.switch.acn056 | 0.0.0_0047 | 2026-11-18 |
-| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0047/) | lumi.switch.acn058 | 0.0.0_0047 | 2026-11-18 |
+| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0047/) | lumi.switch.acn058 | 0.0.0_0047 | 2026-12-07 |
 | [Smoke Detector](Smoke%20Detector/lumi.sensor_smoke.acn03/0.0.0_0017/) | lumi.sensor_smoke.acn03 | 0.0.0_0017 | 2023-03-09 |
 | [Smoke Detector L](Smoke%20Detector%20L/lumi.sensor_smoke.jcn01/0.0.0_0017/) | lumi.sensor_smoke.jcn01 | 0.0.0_0017 | 2022-07-21 |
 | [Smoke Detector X1](Smoke%20Detector%20X1/lumi.sensor_smoke.acn05/0.0.0_0017/) | lumi.sensor_smoke.acn05 | 0.0.0_0017 | 2022-07-21 |
-| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.0/) | aqara.matter.4447_8201 | 1.2.0.0 | 2026-10-19 |
+| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.6/) | aqara.matter.4447_8201 | 1.2.0.6 | 2026-12-07 |
 | [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/lumi.models.4447_8295/0063/) | lumi.models.4447_8295 | 0063 | 2026-10-29 |
 | [Spotlight T2 (15°)](Spotlight%20T2%20%2815%C2%B0%29/lumi.light.acn023/0.0.0_0041/) | lumi.light.acn023 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (24°)](Spotlight%20T2%20%2824%C2%B0%29/lumi.light.acn024/0.0.0_0024/) | lumi.light.acn024 | 0.0.0_0024 | 2022-08-05 |
@@ -409,7 +410,7 @@
 | [TVOC Air Quality Monitor](TVOC%20Air%20Quality%20Monitor/lumi.airmonitor.acn01/0.0.0_0029/) | lumi.airmonitor.acn01 | 0.0.0_0029 | 2022-03-31 |
 | [Thermostat S3](Thermostat%20S3/lumi.airrtc.pcacn2/0.2.6_1118/) | lumi.airrtc.pcacn2 | 0.2.6_1118 | 2023-11-28 |
 | [Thermostat W400 (FCU)](Thermostat%20W400%20%28FCU%29/lumi.airrtc.acn003/1.3.0_0000/) | lumi.airrtc.acn003 | 1.3.0_0000 | 2026-12-01 |
-| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.3.0_0000/) | lumi.airrtc.acn002 | 1.3.0_0000 | 2026-12-01 |
+| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.2.9_0002/) | lumi.airrtc.acn002 | 1.2.9_0002 | 2026-06-30 |
 | [Touchscreen Dial V1](Touchscreen%20Dial%20V1/lumi.switch.acn053/1.2.4_0018/) | lumi.switch.acn053 | 1.2.4_0018 | 2026-09-21 |
 | [Track/Rail Light V1](Track-Rail%20Light%20V1/lumi.light.acn037/0.0.0_0024/) | lumi.light.acn037 | 0.0.0_0024 | 2025-07-29 |
 | [Track/rail Light H1 Pro](Track-rail%20Light%20H1%20Pro/lumi.light.acn006/0.0.0_0040/) | lumi.light.acn006 | 0.0.0_0040 | 2024-01-02 |
@@ -443,14 +444,14 @@
 
 | Device | Model | Version | Released |
 | --- | --- | --- | --- |
-| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0020/) | lumi.camera.acn006 | 4.5.20_0020 | 2026-05-11 |
+| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0022/) | lumi.camera.acn006 | 4.5.20_0022 | 2026-12-11 |
 | [Camera E1](Camera%20E1/lumi.camera.acn007/4.3.4_0004/) | lumi.camera.acn007 | 4.3.4_0004 | 2025-06-04 |
 | [Camera G100](Camera%20G100/lumi.camera.agl005/4.5.45_0004/) | lumi.camera.agl005 | 4.5.45_0004 | 2026-05-29 |
-| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0086/) | lumi.models.4447_12324 | 4.5.60_0086 | 2026-11-09 |
+| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0094/) | lumi.models.4447_12324 | 4.5.60_0094 | 2026-12-10 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.agl001/4.5.30_0004.0013/) | lumi.camera.agl001 | 4.5.30_0004.0013 | 2026-06-22 |
-| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.90_0002.0017/) | lumi.camera.agl010 | 4.5.90_0002.0017 | 2026-11-23 |
-| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.80_0018.0017/) | lumi.camera.acn010 | 4.5.80_0018.0017 | 2026-10-23 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.80_0018.0017/) | lumi.camera.agl004 | 4.5.80_0018.0017 | 2026-10-23 |
+| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.91_0008.0017/) | lumi.camera.agl010 | 4.5.91_0008.0017 | 2026-12-11 |
+| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.90_0008.0017/) | lumi.camera.acn010 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.90_0008.0017/) | lumi.camera.agl004 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G520](Camera%20Hub%20G520/lumi.models.4447_12321/4.5.84_0008.0017/) | lumi.models.4447_12321 | 4.5.84_0008.0017 | 2026-11-06 |
 | [Canon Smart Wall Switch Z1(Double Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Double%20Rocker%29/lumi.switch.acn049/0.0.0_0031/) | lumi.switch.acn049 | 0.0.0_0031 | 2024-01-23 |
 | [Canon Smart Wall Switch Z1(Quadruple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Quadruple%20Rocker%29/lumi.switch.acn055/0.0.0_0031/) | lumi.switch.acn055 | 0.0.0_0031 | 2024-01-23 |
@@ -483,16 +484,16 @@
 | [Floor Lamp T1](Floor%20Lamp%20T1/aqara.matter.4447_6177/1.1.1.4/) | aqara.matter.4447_6177 | 1.1.1.4 | 2026-11-20 |
 | [Floor Lamp T1](Floor%20Lamp%20T1/lumi.models.4447_6207/0036/) | lumi.models.4447_6207 | 0036 | 2026-11-16 |
 | [Home Guardian Hub M410](Home%20Guardian%20Hub%20M410/lumi.models.4447_2096/4.5.70_0066/) | lumi.models.4447_2096 | 4.5.70_0066 | 2026-11-25 |
-| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-11-27 |
+| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-12-07 |
 | [Hub M1S Gen 2](Hub%20M1S%20Gen%202/lumi.gateway.agl002/4.5.30_0013.0013/) | lumi.gateway.agl002 | 4.5.30_0013.0013 | 2026-03-03 |
 | [Hub M2](Hub%20M2/lumi.gateway.agl001/4.5.60_0027.0654/) | lumi.gateway.agl001 | 4.5.60_0027.0654 | 2026-09-10 |
-| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-02 |
+| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-03 |
 | [Hub M3](Hub%20M3/lumi.gateway.agl004/4.5.90_0011/) | lumi.gateway.agl004 | 4.5.90_0011 | 2026-11-26 |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/lumi.light.acn014/0.0.0_0040/) | lumi.light.acn014 | 0.0.0_0040 | 2024-01-03 |
-| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0016/) | lumi.models.4447_6218 | 0016 | 2026-11-17 |
+| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0017/) | lumi.models.4447_6218 | 0017 | 2026-12-03 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/aqara.matter.4447_6184/1.0.6.2/) | aqara.matter.4447_6184 | 1.0.6.2 | 2026-11-23 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/lumi.models.4447_6219/0016/) | lumi.models.4447_6219 | 0016 | 2026-11-17 |
-| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.6.3/) | aqara.matter.4447_6182 | 1.0.6.3 | 2026-11-23 |
+| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.7.2/) | aqara.matter.4447_6182 | 1.0.7.2 | 2026-12-03 |
 | [LED Bulb T2 (E27, CCT)](LED%20Bulb%20T2%20%28E27%2C%20CCT%29/aqara.matter.4447_6148/1.0.6.0/) | aqara.matter.4447_6148 | 1.0.6.0 | 2026-11-27 |
 | [LED Bulb T2 (E27, CCT)](LED%20Bulb%20T2%20%28E27%2C%20CCT%29/lumi.light.agl004/0.0.0_0031/) | lumi.light.agl004 | 0.0.0_0031 | 2026-05-18 |
 | [LED Bulb T2 (E27, RGB CCT)](LED%20Bulb%20T2%20%28E27%2C%20RGB%20CCT%29/aqara.matter.4447_6147/1.0.2.0/) | aqara.matter.4447_6147 | 1.0.2.0 | 2024-11-27 |
@@ -509,7 +510,7 @@
 | [LED Strip T2](LED%20Strip%20T2/aqara.matter.4447_6183/1.1.1.0/) | aqara.matter.4447_6183 | 1.1.1.0 | 2026-11-10 |
 | [LED Strip T2](LED%20Strip%20T2/lumi.models.4447_6212/0036/) | lumi.models.4447_6212 | 0036 | 2026-11-30 |
 | [Light Switch H2 EU (2 Buttons, 1 Channel)](Light%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl009/0.0.0_2226/) | lumi.switch.agl009 | 0.0.0_2226 | 2025-11-18 |
-| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.0.1.0/) | aqara.matter.4447_4105 | 1.0.1.0 | 2025-06-03 |
+| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.1.3.0/) | aqara.matter.4447_4105 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/lumi.switch.agl010/0.0.0_2226/) | lumi.switch.agl010 | 0.0.0_2226 | 2025-11-18 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.0.2.0/) | aqara.matter.4447_4099 | 1.0.2.0 | 2025-07-30 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl004/0.0.0_2327/) | lumi.switch.agl004 | 0.0.0_2327 | 2025-12-04 |
@@ -545,7 +546,7 @@
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/aqara.matter.4447_4162/0.0.6.0/) | aqara.matter.4447_4162 | 0.0.6.0 | 2026-03-25 |
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/lumi.plug.aeu009/0.0.0_0021/) | lumi.plug.aeu009 | 0.0.0_0021 | 2026-03-25 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6643/) | lumi.sensor_occupy.agl8 | 0.0.0_6643 | 2026-12-01 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
 | [Presence Sensor FP1E](Presence%20Sensor%20FP1E/lumi.sensor_occupy.agl1/0.0.0_0035/) | lumi.sensor_occupy.agl1 | 0.0.0_0035 | 2026-08-19 |
 | [Presence Sensor FP2](Presence%20Sensor%20FP2/lumi.motion.agl001/1.3.6_0003/) | lumi.motion.agl001 | 1.3.6_0003 | 2026-05-14 |
@@ -587,7 +588,7 @@
 | [Smart Wall Switch (With Neutral, Single Rocker)](Smart%20Wall%20Switch%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.b1naus01/0.0.0_0031/) | lumi.switch.b1naus01 | 0.0.0_0031 | 2022-01-05 |
 | [Smart Wall Switch H1 EU (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20H1%20EU%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.n2aeu1/0.0.0_1125/) | lumi.switch.n2aeu1 | 0.0.0_1125 | 2024-11-08 |
 | [Smart Wall Switch H1 EU (With Neutral, Single Rocker)](Smart%20Wall%20Switch%20H1%20EU%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.n1aeu1/0.0.0_1125/) | lumi.switch.n1aeu1 | 0.0.0_1125 | 2024-11-08 |
-| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.0.1.0/) | aqara.matter.4447_4104 | 1.0.1.0 | 2025-06-03 |
+| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.1.3.0/) | aqara.matter.4447_4104 | 1.1.3.0 | 2026-12-08 |
 | [Smart Wall Switch T1 (No Neutral, Double Rocker)](Smart%20Wall%20Switch%20T1%20%28No%20Neutral%2C%20Double%20Rocker%29/lumi.switch.b2lacn01/0.0.0_0032/) | lumi.switch.b2lacn01 | 0.0.0_0032 | 2020-07-02 |
 | [Smart Wall Switch T1 (No Neutral, Single Rocker)](Smart%20Wall%20Switch%20T1%20%28No%20Neutral%2C%20Single%20Rocker%29/lumi.switch.b1lacn01/0.0.0_0032/) | lumi.switch.b1lacn01 | 0.0.0_0032 | 2020-07-02 |
 | [Smart Wall Switch T1 (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20T1%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.b2nacn01/0.0.0_0028/) | lumi.switch.b2nacn01 | 0.0.0_0028 | 2024-08-26 |
@@ -599,14 +600,14 @@
 | [Smart wall switch Z1 Pro (single button version)](Smart%20wall%20switch%20Z1%20Pro%20%28single%20button%20version%29/lumi.switch.acn056/0.0.0_0031/) | lumi.switch.acn056 | 0.0.0_0031 | 2024-01-23 |
 | [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0031/) | lumi.switch.acn058 | 0.0.0_0031 | 2024-01-23 |
 | [Smoke Detector](Smoke%20Detector/lumi.sensor_smoke.acn03/0.0.0_0017/) | lumi.sensor_smoke.acn03 | 0.0.0_0017 | 2023-03-09 |
-| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.0/) | aqara.matter.4447_8201 | 1.2.0.0 | 2026-10-19 |
+| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.6/) | aqara.matter.4447_8201 | 1.2.0.6 | 2026-12-07 |
 | [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/lumi.models.4447_8295/0063/) | lumi.models.4447_8295 | 0063 | 2026-10-29 |
 | [Spotlight T2 (15°)](Spotlight%20T2%20%2815%C2%B0%29/lumi.light.acn023/0.0.0_0041/) | lumi.light.acn023 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (24°)](Spotlight%20T2%20%2824%C2%B0%29/lumi.light.acn024/0.0.0_0041/) | lumi.light.acn024 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (36°)](Spotlight%20T2%20%2836%C2%B0%29/lumi.light.acn025/0.0.0_0041/) | lumi.light.acn025 | 0.0.0_0041 | 2024-01-03 |
 | [TVOC Air Quality Monitor](TVOC%20Air%20Quality%20Monitor/lumi.airmonitor.acn01/0.0.0_0029/) | lumi.airmonitor.acn01 | 0.0.0_0029 | 2022-03-31 |
 | [Thermostat W400 (FCU)](Thermostat%20W400%20%28FCU%29/lumi.airrtc.acn003/1.3.0_0000/) | lumi.airrtc.acn003 | 1.3.0_0000 | 2026-12-01 |
-| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.3.0_0000/) | lumi.airrtc.acn002 | 1.3.0_0000 | 2026-12-01 |
+| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.2.9_0002/) | lumi.airrtc.acn002 | 1.2.9_0002 | 2026-06-30 |
 | [Touchscreen Dial V1](Touchscreen%20Dial%20V1/lumi.switch.acn053/1.2.4_0018/) | lumi.switch.acn053 | 1.2.4_0018 | 2026-09-21 |
 | [Touchscreen Switch S100 US](Touchscreen%20Switch%20S100%20US/aqara.matter.4447_4145/1.0.3.0/) | aqara.matter.4447_4145 | 1.0.3.0 | 2026-03-02 |
 | [Track/Rail Light V1](Track-Rail%20Light%20V1/lumi.light.acn037/0.0.0_0024/) | lumi.light.acn037 | 0.0.0_0024 | 2025-07-29 |
@@ -624,13 +625,13 @@
 
 | Device | Model | Version | Released |
 | --- | --- | --- | --- |
-| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0020/) | lumi.camera.acn006 | 4.5.20_0020 | 2026-05-11 |
+| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0022/) | lumi.camera.acn006 | 4.5.20_0022 | 2026-12-11 |
 | [Camera G100](Camera%20G100/lumi.camera.agl005/4.5.45_0004/) | lumi.camera.agl005 | 4.5.45_0004 | 2026-05-29 |
-| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0086/) | lumi.models.4447_12324 | 4.5.60_0086 | 2026-11-09 |
+| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0094/) | lumi.models.4447_12324 | 4.5.60_0094 | 2026-12-10 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.agl001/4.5.30_0004.0013/) | lumi.camera.agl001 | 4.5.30_0004.0013 | 2026-06-22 |
-| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.90_0002.0017/) | lumi.camera.agl010 | 4.5.90_0002.0017 | 2026-11-23 |
-| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.80_0018.0017/) | lumi.camera.acn010 | 4.5.80_0018.0017 | 2026-10-23 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.80_0018.0017/) | lumi.camera.agl004 | 4.5.80_0018.0017 | 2026-10-23 |
+| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.91_0008.0017/) | lumi.camera.agl010 | 4.5.91_0008.0017 | 2026-12-11 |
+| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.90_0008.0017/) | lumi.camera.acn010 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.90_0008.0017/) | lumi.camera.agl004 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G520](Camera%20Hub%20G520/lumi.models.4447_12321/4.5.84_0008.0017/) | lumi.models.4447_12321 | 4.5.84_0008.0017 | 2026-11-06 |
 | [Canon Smart Wall Switch Z1(Triple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Triple%20Rocker%29/lumi.switch.acn054/0.0.0_0031/) | lumi.switch.acn054 | 0.0.0_0031 | 2024-01-23 |
 | [Ceiling Light L1-350](Ceiling%20Light%20L1-350/lumi.light.acn003/0.0.0_0029/) | lumi.light.acn003 | 0.0.0_0029 | 2023-09-11 |
@@ -654,10 +655,10 @@
 | [Floor Lamp T1](Floor%20Lamp%20T1/aqara.matter.4447_6177/1.0.4.0/) | aqara.matter.4447_6177 | 1.0.4.0 | 2026-08-13 |
 | [Floor Lamp T1](Floor%20Lamp%20T1/lumi.models.4447_6207/0034/) | lumi.models.4447_6207 | 0034 | 2026-10-21 |
 | [Home Guardian Hub M410](Home%20Guardian%20Hub%20M410/lumi.models.4447_2096/4.5.70_0066/) | lumi.models.4447_2096 | 4.5.70_0066 | 2026-11-25 |
-| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.80_0007.0017/) | lumi.gateway.agl008 | 4.5.80_0007.0017 | 2026-09-28 |
+| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-12-07 |
 | [Hub M1S Gen 2](Hub%20M1S%20Gen%202/lumi.gateway.agl002/4.5.30_0013.0013/) | lumi.gateway.agl002 | 4.5.30_0013.0013 | 2026-03-03 |
 | [Hub M2](Hub%20M2/lumi.gateway.agl001/4.5.60_0027.0654/) | lumi.gateway.agl001 | 4.5.60_0027.0654 | 2026-09-10 |
-| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.80_0007/) | lumi.gateway.agl011 | 4.5.80_0007 | 2026-09-28 |
+| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-03 |
 | [Hub M3](Hub%20M3/lumi.gateway.agl004/4.5.90_0011/) | lumi.gateway.agl004 | 4.5.90_0011 | 2026-11-26 |
 | [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/lumi.bhf_light.acn001/0.0.7_0735/) | lumi.bhf_light.acn001 | 0.0.7_0735 | 2026-11-24 |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/lumi.light.acn014/0.0.0_0040/) | lumi.light.acn014 | 0.0.0_0040 | 2024-01-03 |
@@ -670,11 +671,11 @@
 | [LED Strip T1](LED%20Strip%20T1/lumi.light.acn132/0.0.0_2627/) | lumi.light.acn132 | 0.0.0_2627 | 2023-06-16 |
 | [LED Strip T2](LED%20Strip%20T2/aqara.matter.4447_6183/1.0.1.0/) | aqara.matter.4447_6183 | 1.0.1.0 | 2026-08-13 |
 | [LED Strip T2](LED%20Strip%20T2/lumi.models.4447_6212/0034/) | lumi.models.4447_6212 | 0034 | 2026-10-21 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.0.3.0/) | aqara.matter.4447_4099 | 1.0.3.0 | 2025-09-23 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.1.3.0/) | aqara.matter.4447_4099 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl004/0.0.0_2327/) | lumi.switch.agl004 | 0.0.0_2327 | 2025-12-04 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.0.3.0/) | aqara.matter.4447_4100 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.1.3.0/) | aqara.matter.4447_4100 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/lumi.switch.agl005/0.0.0_2327/) | lumi.switch.agl005 | 0.0.0_2327 | 2025-12-04 |
-| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.0.3.0/) | aqara.matter.4447_4101 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.1.3.0/) | aqara.matter.4447_4101 | 1.1.3.0 | 2026-12-07 |
 | [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/lumi.switch.agl006/0.0.0_2327/) | lumi.switch.agl006 | 0.0.0_2327 | 2025-10-28 |
 | [MagicPad/Panel Hub S1 Plus](MagicPad-Panel%20Hub%20S1%20Plus/lumi.switch.agl003/4.5.80_0016.0017/) | lumi.switch.agl003 | 4.5.80_0016.0017 | 2026-10-30 |
 | [Motion Sensor P1](Motion%20Sensor%20P1/lumi.motion.ac02/0.0.0_0010/) | lumi.motion.ac02 | 0.0.0_0010 | 2023-02-17 |
@@ -683,7 +684,7 @@
 | [Multi-State Sensor P100](Multi-State%20Sensor%20P100/lumi.vibration.agl002/0.0.0_0025/) | lumi.vibration.agl002 | 0.0.0_0025 | 2026-09-20 |
 | [Outdoor Camera G510](Outdoor%20Camera%20G510/lumi.camera.agl017/4.5.20_0124/) | lumi.camera.agl017 | 4.5.20_0124 | 2026-07-30 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6643/) | lumi.sensor_occupy.agl8 | 0.0.0_6643 | 2026-12-01 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
 | [Presence Sensor FP1E](Presence%20Sensor%20FP1E/lumi.sensor_occupy.agl1/0.0.0_0035/) | lumi.sensor_occupy.agl1 | 0.0.0_0035 | 2026-08-19 |
 | [Presence Sensor FP2](Presence%20Sensor%20FP2/lumi.motion.agl001/1.3.6_0003/) | lumi.motion.agl001 | 1.3.6_0003 | 2026-05-14 |
@@ -721,7 +722,7 @@
 | [Smart door lock A100 (International version)](Smart%20door%20lock%20A100%20%28International%20version%29/aqara.lock.agl002/3.0.0_0039/) | aqara.lock.agl002 | 3.0.0_0039 | 2023-07-19 |
 | [Smart socket T1](Smart%20socket%20T1/lumi.plug.macn01/0.0.0_0031/) | lumi.plug.macn01 | 0.0.0_0031 | 2020-10-30 |
 | [Smoke Detector](Smoke%20Detector/lumi.sensor_smoke.acn03/0.0.0_0017/) | lumi.sensor_smoke.acn03 | 0.0.0_0017 | 2023-03-09 |
-| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.0/) | aqara.matter.4447_8201 | 1.2.0.0 | 2026-10-19 |
+| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.6/) | aqara.matter.4447_8201 | 1.2.0.6 | 2026-12-07 |
 | [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/lumi.models.4447_8295/0063/) | lumi.models.4447_8295 | 0063 | 2026-10-29 |
 | [Spotlight T2 (15°)](Spotlight%20T2%20%2815%C2%B0%29/lumi.light.acn023/0.0.0_0041/) | lumi.light.acn023 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (24°)](Spotlight%20T2%20%2824%C2%B0%29/lumi.light.acn024/0.0.0_0041/) | lumi.light.acn024 | 0.0.0_0041 | 2024-01-03 |
@@ -729,7 +730,7 @@
 | [Spotlight V1](Spotlight%20V1/lumi.light.acn036/0.0.0_0028/) | lumi.light.acn036 | 0.0.0_0028 | 2026-04-09 |
 | [TVOC Air Quality Monitor](TVOC%20Air%20Quality%20Monitor/lumi.airmonitor.acn01/0.0.0_0029/) | lumi.airmonitor.acn01 | 0.0.0_0029 | 2022-03-31 |
 | [Thermostat W400 (FCU)](Thermostat%20W400%20%28FCU%29/lumi.airrtc.acn003/1.3.0_0000/) | lumi.airrtc.acn003 | 1.3.0_0000 | 2026-12-01 |
-| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.3.0_0000/) | lumi.airrtc.acn002 | 1.3.0_0000 | 2026-12-01 |
+| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.2.9_0002/) | lumi.airrtc.acn002 | 1.2.9_0002 | 2026-06-30 |
 | [Touchscreen Dial V1](Touchscreen%20Dial%20V1/lumi.switch.acn053/1.2.4_0018/) | lumi.switch.acn053 | 1.2.4_0018 | 2026-09-21 |
 | [Touchscreen Switch S100 US](Touchscreen%20Switch%20S100%20US/aqara.matter.4447_4145/1.0.3.0/) | aqara.matter.4447_4145 | 1.0.3.0 | 2026-03-02 |
 | [Track/rail Light H1 Pro](Track-rail%20Light%20H1%20Pro/lumi.light.acn006/0.0.0_0039/) | lumi.light.acn006 | 0.0.0_0039 | 2023-03-29 |
@@ -798,7 +799,7 @@
 | [Nebula H1/Yunxi D1S/Yunyao Z1S Ceiling Light](Nebula%20H1-Yunxi%20D1S-Yunyao%20Z1S%20Ceiling%20Light/lumi.light.acn033/0.0.0_0028/) | lumi.light.acn033 | 0.0.0_0028 | 2025-05-19 |
 | [Outdoor Camera G510](Outdoor%20Camera%20G510/lumi.camera.agl017/4.5.20_0124/) | lumi.camera.agl017 | 4.5.20_0124 | 2026-07-30 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-05-26 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
 | [Presence Sensor FP1E](Presence%20Sensor%20FP1E/lumi.sensor_occupy.agl1/0.0.0_0035/) | lumi.sensor_occupy.agl1 | 0.0.0_0035 | 2026-08-19 |
 | [Presence Sensor FP2](Presence%20Sensor%20FP2/lumi.motion.agl001/1.3.6_0003/) | lumi.motion.agl001 | 1.3.6_0003 | 2026-05-14 |
@@ -850,23 +851,23 @@
 
 | Device | Model | Version | Released |
 | --- | --- | --- | --- |
-| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0020/) | lumi.camera.acn006 | 4.5.20_0020 | 2026-05-11 |
+| [Camera E1](Camera%20E1/lumi.camera.acn006/4.5.20_0022/) | lumi.camera.acn006 | 4.5.20_0022 | 2026-12-11 |
 | [Camera E1](Camera%20E1/lumi.camera.acn007/4.5.20_0020/) | lumi.camera.acn007 | 4.5.20_0020 | 2026-11-27 |
 | [Camera G100](Camera%20G100/lumi.camera.acn016/4.5.45_0004/) | lumi.camera.acn016 | 4.5.45_0004 | 2026-11-27 |
 | [Camera G100](Camera%20G100/lumi.camera.agl005/4.5.45_0004/) | lumi.camera.agl005 | 4.5.45_0004 | 2026-05-29 |
-| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0086/) | lumi.models.4447_12324 | 4.5.60_0086 | 2026-11-09 |
+| [Camera G510 (Battery)](Camera%20G510%20%28Battery%29/lumi.models.4447_12324/4.5.60_0094/) | lumi.models.4447_12324 | 4.5.60_0094 | 2026-12-10 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.acn003/4.5.30_0004.0013/) | lumi.camera.acn003 | 4.5.30_0004.0013 | 2026-06-22 |
 | [Camera Hub G2H Pro](Camera%20Hub%20G2H%20Pro/lumi.camera.agl001/4.5.30_0004.0013/) | lumi.camera.agl001 | 4.5.30_0004.0013 | 2026-06-22 |
-| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.90_0002.0017/) | lumi.camera.agl010 | 4.5.90_0002.0017 | 2026-11-23 |
-| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.80_0018.0017/) | lumi.camera.acn009 | 4.5.80_0018.0017 | 2026-11-27 |
-| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.80_0018.0017/) | lumi.camera.acn010 | 4.5.80_0018.0017 | 2026-10-23 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.80_0016.0017/) | lumi.camera.agl003 | 4.5.80_0016.0017 | 2026-11-27 |
-| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.80_0018.0017/) | lumi.camera.agl004 | 4.5.80_0018.0017 | 2026-10-23 |
+| [Camera Hub G350](Camera%20Hub%20G350/lumi.camera.agl010/4.5.91_0008.0017/) | lumi.camera.agl010 | 4.5.91_0008.0017 | 2026-12-11 |
+| [Camera Hub G5 (PoE)](Camera%20Hub%20G5%20%28PoE%29/lumi.camera.acn009/4.5.90_0008.0017/) | lumi.camera.acn009 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (PoE)](Camera%20Hub%20G5%20Pro%20%28PoE%29/lumi.camera.acn010/4.5.90_0008.0017/) | lumi.camera.acn010 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl003/4.5.90_0008.0017/) | lumi.camera.agl003 | 4.5.90_0008.0017 | 2026-12-08 |
+| [Camera Hub G5 Pro (Wi-Fi)](Camera%20Hub%20G5%20Pro%20%28Wi-Fi%29/lumi.camera.agl004/4.5.90_0008.0017/) | lumi.camera.agl004 | 4.5.90_0008.0017 | 2026-12-08 |
 | [Camera Hub G520](Camera%20Hub%20G520/lumi.models.4447_12321/4.5.84_0008.0017/) | lumi.models.4447_12321 | 4.5.84_0008.0017 | 2026-11-06 |
-| [Canon Smart Wall Switch Z1(Double Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Double%20Rocker%29/lumi.switch.acn049/0.0.0_0031/) | lumi.switch.acn049 | 0.0.0_0031 | 2024-01-23 |
-| [Canon Smart Wall Switch Z1(Quadruple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Quadruple%20Rocker%29/lumi.switch.acn055/0.0.0_0031/) | lumi.switch.acn055 | 0.0.0_0031 | 2024-01-23 |
-| [Canon Smart Wall Switch Z1(Single Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Single%20Rocker%29/lumi.switch.acn048/0.0.0_0031/) | lumi.switch.acn048 | 0.0.0_0031 | 2024-01-23 |
-| [Canon Smart Wall Switch Z1(Triple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Triple%20Rocker%29/lumi.switch.acn054/0.0.0_0031/) | lumi.switch.acn054 | 0.0.0_0031 | 2024-01-23 |
+| [Canon Smart Wall Switch Z1(Double Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Double%20Rocker%29/lumi.switch.acn049/0.0.0_0047/) | lumi.switch.acn049 | 0.0.0_0047 | 2026-12-07 |
+| [Canon Smart Wall Switch Z1(Quadruple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Quadruple%20Rocker%29/lumi.switch.acn055/0.0.0_0047/) | lumi.switch.acn055 | 0.0.0_0047 | 2026-12-07 |
+| [Canon Smart Wall Switch Z1(Single Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Single%20Rocker%29/lumi.switch.acn048/0.0.0_0047/) | lumi.switch.acn048 | 0.0.0_0047 | 2026-12-07 |
+| [Canon Smart Wall Switch Z1(Triple Rocker)](Canon%20Smart%20Wall%20Switch%20Z1%28Triple%20Rocker%29/lumi.switch.acn054/0.0.0_0047/) | lumi.switch.acn054 | 0.0.0_0047 | 2026-12-07 |
 | [Ceiling Light L1-350](Ceiling%20Light%20L1-350/lumi.light.acn003/0.0.0_0029/) | lumi.light.acn003 | 0.0.0_0029 | 2023-09-11 |
 | [Ceiling Light T1](Ceiling%20Light%20T1/lumi.light.acn031/0.0.0_0026/) | lumi.light.acn031 | 0.0.0_0026 | 2024-01-05 |
 | [Ceiling Light T1M](Ceiling%20Light%20T1M/lumi.light.acn032/0.0.0_0026/) | lumi.light.acn032 | 0.0.0_0026 | 2024-01-05 |
@@ -897,20 +898,20 @@
 | [Floor Lamp T1](Floor%20Lamp%20T1/aqara.matter.4447_6177/1.1.1.4/) | aqara.matter.4447_6177 | 1.1.1.4 | 2026-11-20 |
 | [Floor Lamp T1](Floor%20Lamp%20T1/lumi.models.4447_6207/0036/) | lumi.models.4447_6207 | 0036 | 2026-11-16 |
 | [Home Guardian Hub M410](Home%20Guardian%20Hub%20M410/lumi.models.4447_2096/4.5.70_0066/) | lumi.models.4447_2096 | 4.5.70_0066 | 2026-11-25 |
-| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-11-27 |
+| [Hub M100](Hub%20M100/lumi.gateway.agl008/4.5.90_0011.0017/) | lumi.gateway.agl008 | 4.5.90_0011.0017 | 2026-12-07 |
 | [Hub M1S Gen 2](Hub%20M1S%20Gen%202/lumi.gateway.agl002/4.5.30_0013.0013/) | lumi.gateway.agl002 | 4.5.30_0013.0013 | 2026-03-03 |
 | [Hub M1S series 2](Hub%20M1S%20series%202/lumi.gateway.acn008/4.5.30_0013.0013/) | lumi.gateway.acn008 | 4.5.30_0013.0013 | 2026-02-25 |
 | [Hub M2](Hub%20M2/lumi.gateway.agl001/4.5.60_0027.0654/) | lumi.gateway.agl001 | 4.5.60_0027.0654 | 2026-09-10 |
 | [Hub M2 2022](Hub%20M2%202022/lumi.gateway.iragl8/4.5.60_0025.0013/) | lumi.gateway.iragl8 | 4.5.60_0025.0013 | 2026-08-06 |
-| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-02 |
+| [Hub M200](Hub%20M200/lumi.gateway.agl011/4.5.90_0011/) | lumi.gateway.agl011 | 4.5.90_0011 | 2026-12-03 |
 | [Hub M3](Hub%20M3/lumi.gateway.acn012/4.5.90_0011/) | lumi.gateway.acn012 | 4.5.90_0011 | 2026-11-23 |
 | [Hub M3](Hub%20M3/lumi.gateway.agl004/4.5.90_0011/) | lumi.gateway.agl004 | 4.5.90_0011 | 2026-11-26 |
 | [Intelligent Bathroom Heater T1](Intelligent%20Bathroom%20Heater%20T1/lumi.bhf_light.acn001/0.0.7_0735/) | lumi.bhf_light.acn001 | 0.0.7_0735 | 2026-11-24 |
 | [LED Bulb T1 (Tunable White)](LED%20Bulb%20T1%20%28Tunable%20White%29/lumi.light.acn014/0.0.0_0040/) | lumi.light.acn014 | 0.0.0_0040 | 2024-01-03 |
-| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0016/) | lumi.models.4447_6218 | 0016 | 2026-11-17 |
+| [LED Bulb T2 (E14, RGB CCT)](LED%20Bulb%20T2%20%28E14%2C%20RGB%20CCT%29/lumi.models.4447_6218/0017/) | lumi.models.4447_6218 | 0017 | 2026-12-03 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/aqara.matter.4447_6184/1.0.6.2/) | aqara.matter.4447_6184 | 1.0.6.2 | 2026-11-23 |
 | [LED Bulb T2 (E14/E12, CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20CCT%29/lumi.models.4447_6219/0016/) | lumi.models.4447_6219 | 0016 | 2026-11-17 |
-| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.6.3/) | aqara.matter.4447_6182 | 1.0.6.3 | 2026-11-23 |
+| [LED Bulb T2 (E14/E12, RGB CCT)](LED%20Bulb%20T2%20%28E14-E12%2C%20RGB%20CCT%29/aqara.matter.4447_6182/1.0.7.2/) | aqara.matter.4447_6182 | 1.0.7.2 | 2026-12-03 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/aqara.matter.4447_6146/1.0.6.0/) | aqara.matter.4447_6146 | 1.0.6.0 | 2026-11-27 |
 | [LED Bulb T2 (E26, CCT)](LED%20Bulb%20T2%20%28E26%2C%20CCT%29/lumi.light.agl002/0.0.0_0031/) | lumi.light.agl002 | 0.0.0_0031 | 2026-05-18 |
 | [LED Bulb T2 (E26, RGB CCT)](LED%20Bulb%20T2%20%28E26%2C%20RGB%20CCT%29/aqara.matter.4447_6145/1.0.2.0/) | aqara.matter.4447_6145 | 1.0.2.0 | 2024-11-27 |
@@ -932,17 +933,17 @@
 | [LED Strip T2](LED%20Strip%20T2/aqara.matter.4447_6183/1.1.1.0/) | aqara.matter.4447_6183 | 1.1.1.0 | 2026-11-10 |
 | [LED Strip T2](LED%20Strip%20T2/lumi.models.4447_6212/0036/) | lumi.models.4447_6212 | 0036 | 2026-11-30 |
 | [Light Switch H2 EU (2 Buttons, 1 Channel)](Light%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl009/0.0.0_2226/) | lumi.switch.agl009 | 0.0.0_2226 | 2025-11-18 |
-| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.0.1.0/) | aqara.matter.4447_4105 | 1.0.1.0 | 2025-06-03 |
+| [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4105/1.1.3.0/) | aqara.matter.4447_4105 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 EU (4 Buttons, 2 Channels)](Light%20Switch%20H2%20EU%20%284%20Buttons%2C%202%20Channels%29/lumi.switch.agl010/0.0.0_2226/) | lumi.switch.agl010 | 0.0.0_2226 | 2025-11-18 |
 | [Light Switch H2 JP (2 Buttons, 1 Channel)](Light%20Switch%20H2%20JP%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4270/1.1.1.4/) | aqara.matter.4447_4270 | 1.1.1.4 | 2026-05-13 |
 | [Light Switch H2 JP (2 Buttons, 1 Channel)](Light%20Switch%20H2%20JP%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl031/0.0.0_2531/) | lumi.switch.agl031 | 0.0.0_2531 | 2026-05-13 |
 | [Light Switch H2 JP (4 Buttons, 2 Channels)](Light%20Switch%20H2%20JP%20%284%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4271/1.1.1.4/) | aqara.matter.4447_4271 | 1.1.1.4 | 2026-05-13 |
 | [Light Switch H2 JP (4 Buttons, 2 Channels)](Light%20Switch%20H2%20JP%20%284%20Buttons%2C%202%20Channels%29/lumi.switch.agl032/0.0.0_2531/) | lumi.switch.agl032 | 0.0.0_2531 | 2026-05-13 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.0.3.0/) | aqara.matter.4447_4099 | 1.0.3.0 | 2025-09-23 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4099/1.1.3.0/) | aqara.matter.4447_4099 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 1 Channel)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%201%20Channel%29/lumi.switch.agl004/0.0.0_2732/) | lumi.switch.agl004 | 0.0.0_2732 | 2026-11-30 |
-| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.0.3.0/) | aqara.matter.4447_4100 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/aqara.matter.4447_4100/1.1.3.0/) | aqara.matter.4447_4100 | 1.1.3.0 | 2026-12-08 |
 | [Light Switch H2 Vertical/Horizontal/US (2 Buttons, 2 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%282%20Buttons%2C%202%20Channels%29/lumi.switch.agl005/0.0.0_2327/) | lumi.switch.agl005 | 0.0.0_2327 | 2025-12-04 |
-| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.0.3.0/) | aqara.matter.4447_4101 | 1.0.3.0 | 2025-10-13 |
+| [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/aqara.matter.4447_4101/1.1.3.0/) | aqara.matter.4447_4101 | 1.1.3.0 | 2026-12-07 |
 | [Light Switch H2 Vertical/Horizontal/US (4 Buttons, 3 Channels)](Light%20Switch%20H2%20Vertical-Horizontal-US%20%284%20Buttons%2C%203%20Channels%29/lumi.switch.agl006/0.0.0_2327/) | lumi.switch.agl006 | 0.0.0_2327 | 2025-10-28 |
 | [Magic Switch S1E](Magic%20Switch%20S1E/lumi.switch.acn032/2.2.2_0006.0000/) | lumi.switch.acn032 | 2.2.2_0006.0000 | 2026-06-15 |
 | [MagicPad/Panel Hub S1 Plus](MagicPad-Panel%20Hub%20S1%20Plus/lumi.switch.agl003/4.5.80_0016.0017/) | lumi.switch.agl003 | 4.5.80_0016.0017 | 2026-10-30 |
@@ -974,7 +975,7 @@
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/aqara.matter.4447_4162/0.0.6.0/) | aqara.matter.4447_4162 | 0.0.6.0 | 2026-03-25 |
 | [Power Plug H2 UK (RGB)](Power%20Plug%20H2%20UK%20%28RGB%29/lumi.plug.aeu009/0.0.0_0021/) | lumi.plug.aeu009 | 0.0.0_0021 | 2026-03-25 |
 | [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/aqara.matter.4447_8197/1.1.3.8/) | aqara.matter.4447_8197 | 1.1.3.8 | 2026-05-26 |
-| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6643/) | lumi.sensor_occupy.agl8 | 0.0.0_6643 | 2026-12-01 |
+| [Presence Multi-Sensor FP300](Presence%20Multi-Sensor%20FP300/lumi.sensor_occupy.agl8/0.0.0_6542/) | lumi.sensor_occupy.agl8 | 0.0.0_6542 | 2026-10-14 |
 | [Presence Sensor FP1](Presence%20Sensor%20FP1/lumi.motion.ac01/0.0.0_0058/) | lumi.motion.ac01 | 0.0.0_0058 | 2024-01-03 |
 | [Presence Sensor FP1E](Presence%20Sensor%20FP1E/lumi.sensor_occupy.agl1/0.0.0_0035/) | lumi.sensor_occupy.agl1 | 0.0.0_0035 | 2026-08-19 |
 | [Presence Sensor FP2](Presence%20Sensor%20FP2/lumi.motion.agl001/1.3.6_0003/) | lumi.motion.agl001 | 1.3.6_0003 | 2026-05-14 |
@@ -1029,7 +1030,7 @@
 | [Smart Wall Switch H1M (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20H1M%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.acn030/15/) | lumi.switch.acn030 | 15 | 2025-03-31 |
 | [Smart Wall Switch H1M (With Neutral, Single Rocker)](Smart%20Wall%20Switch%20H1M%20%28With%20Neutral%2C%20Single%20Rocker%29/lumi.switch.acn029/15/) | lumi.switch.acn029 | 15 | 2025-04-02 |
 | [Smart Wall Switch H1M (With Neutral, Triple Rocker)](Smart%20Wall%20Switch%20H1M%20%28With%20Neutral%2C%20Triple%20Rocker%29/lumi.switch.acn031/15/) | lumi.switch.acn031 | 15 | 2025-04-02 |
-| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.0.1.0/) | aqara.matter.4447_4104 | 1.0.1.0 | 2025-06-03 |
+| [Smart Wall Switch H2 EU (2 Buttons, 1 Channel)](Smart%20Wall%20Switch%20H2%20EU%20%282%20Buttons%2C%201%20Channel%29/aqara.matter.4447_4104/1.1.3.0/) | aqara.matter.4447_4104 | 1.1.3.0 | 2026-12-08 |
 | [Smart Wall Switch T1 (No Neutral, Double Rocker)](Smart%20Wall%20Switch%20T1%20%28No%20Neutral%2C%20Double%20Rocker%29/lumi.switch.b2lacn01/0.0.0_0032/) | lumi.switch.b2lacn01 | 0.0.0_0032 | 2020-07-02 |
 | [Smart Wall Switch T1 (No Neutral, Single Rocker)](Smart%20Wall%20Switch%20T1%20%28No%20Neutral%2C%20Single%20Rocker%29/lumi.switch.b1lacn01/0.0.0_0032/) | lumi.switch.b1lacn01 | 0.0.0_0032 | 2020-07-02 |
 | [Smart Wall Switch T1 (With Neutral, Double Rocker)](Smart%20Wall%20Switch%20T1%20%28With%20Neutral%2C%20Double%20Rocker%29/lumi.switch.b2nacn01/0.0.0_0028/) | lumi.switch.b2nacn01 | 0.0.0_0028 | 2024-08-26 |
@@ -1037,19 +1038,19 @@
 | [Smart Wall hub V1](Smart%20Wall%20hub%20V1/lumi.gateway.acn011/4.5.20_0023.0017/) | lumi.gateway.acn011 | 4.5.20_0023.0017 | 2025-12-08 |
 | [Smart door lock A100 (International version)](Smart%20door%20lock%20A100%20%28International%20version%29/aqara.lock.agl002/3.0.0_0046/) | aqara.lock.agl002 | 3.0.0_0046 | 2026-01-26 |
 | [Smart socket T1](Smart%20socket%20T1/lumi.plug.macn01/0.0.0_0031/) | lumi.plug.macn01 | 0.0.0_0031 | 2020-10-30 |
-| [Smart wall switch Z1 Pro (double-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28double-button%20version%29/lumi.switch.acn057/0.0.0_0040/) | lumi.switch.acn057 | 0.0.0_0040 | 2025-08-29 |
-| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0040/) | lumi.switch.acn059 | 0.0.0_0040 | 2025-08-29 |
-| [Smart wall switch Z1 Pro (single button version)](Smart%20wall%20switch%20Z1%20Pro%20%28single%20button%20version%29/lumi.switch.acn056/0.0.0_0040/) | lumi.switch.acn056 | 0.0.0_0040 | 2025-08-29 |
-| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0040/) | lumi.switch.acn058 | 0.0.0_0040 | 2025-08-29 |
+| [Smart wall switch Z1 Pro (double-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28double-button%20version%29/lumi.switch.acn057/0.0.0_0047/) | lumi.switch.acn057 | 0.0.0_0047 | 2026-11-18 |
+| [Smart wall switch Z1 Pro (four-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28four-button%20version%29/lumi.switch.acn059/0.0.0_0047/) | lumi.switch.acn059 | 0.0.0_0047 | 2026-12-07 |
+| [Smart wall switch Z1 Pro (single button version)](Smart%20wall%20switch%20Z1%20Pro%20%28single%20button%20version%29/lumi.switch.acn056/0.0.0_0047/) | lumi.switch.acn056 | 0.0.0_0047 | 2026-11-18 |
+| [Smart wall switch Z1 Pro (three-button version)](Smart%20wall%20switch%20Z1%20Pro%20%28three-button%20version%29/lumi.switch.acn058/0.0.0_0047/) | lumi.switch.acn058 | 0.0.0_0047 | 2026-12-07 |
 | [Smoke Detector](Smoke%20Detector/lumi.sensor_smoke.acn03/0.0.0_0017/) | lumi.sensor_smoke.acn03 | 0.0.0_0017 | 2023-03-09 |
-| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.0/) | aqara.matter.4447_8201 | 1.2.0.0 | 2026-10-19 |
+| [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/aqara.matter.4447_8201/1.2.0.6/) | aqara.matter.4447_8201 | 1.2.0.6 | 2026-12-07 |
 | [Spatial Multi-Sensor FP400](Spatial%20Multi-Sensor%20FP400/lumi.models.4447_8295/0063/) | lumi.models.4447_8295 | 0063 | 2026-10-29 |
 | [Spotlight T2 (15°)](Spotlight%20T2%20%2815%C2%B0%29/lumi.light.acn023/0.0.0_0041/) | lumi.light.acn023 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (24°)](Spotlight%20T2%20%2824%C2%B0%29/lumi.light.acn024/0.0.0_0041/) | lumi.light.acn024 | 0.0.0_0041 | 2024-01-03 |
 | [Spotlight T2 (36°)](Spotlight%20T2%20%2836%C2%B0%29/lumi.light.acn025/0.0.0_0041/) | lumi.light.acn025 | 0.0.0_0041 | 2024-01-03 |
 | [TVOC Air Quality Monitor](TVOC%20Air%20Quality%20Monitor/lumi.airmonitor.acn01/0.0.0_0029/) | lumi.airmonitor.acn01 | 0.0.0_0029 | 2022-03-31 |
 | [Thermostat W400 (FCU)](Thermostat%20W400%20%28FCU%29/lumi.airrtc.acn003/1.3.0_0000/) | lumi.airrtc.acn003 | 1.3.0_0000 | 2026-12-01 |
-| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.3.0_0000/) | lumi.airrtc.acn002 | 1.3.0_0000 | 2026-12-01 |
+| [Thermostat W400 (VRF)](Thermostat%20W400%20%28VRF%29/lumi.airrtc.acn002/1.2.9_0002/) | lumi.airrtc.acn002 | 1.2.9_0002 | 2026-06-30 |
 | [Touchscreen Dial V1](Touchscreen%20Dial%20V1/lumi.switch.acn053/1.2.4_0018/) | lumi.switch.acn053 | 1.2.4_0018 | 2026-09-21 |
 | [Touchscreen Switch S100 US](Touchscreen%20Switch%20S100%20US/aqara.matter.4447_4145/1.0.3.0/) | aqara.matter.4447_4145 | 1.0.3.0 | 2026-03-02 |
 | [Track/Rail Light V1](Track-Rail%20Light%20V1/lumi.light.acn037/0.0.0_0024/) | lumi.light.acn037 | 0.0.0_0024 | 2025-07-29 |

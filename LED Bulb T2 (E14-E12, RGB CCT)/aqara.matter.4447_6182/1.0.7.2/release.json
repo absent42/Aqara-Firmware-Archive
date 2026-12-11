@@ -1,0 +1,15 @@
+{
+  "model": "aqara.matter.4447_6182",
+  "friendlyName": "LED Bulb T2 (E14/E12, RGB CCT)",
+  "firmwareVersion": "1.0.7.2",
+  "firmwareMD5": "5a27a74c5478a952d720e14d3d21d351",
+  "fileSize": 1205248,
+  "releaseNotes": "1.Fix known bugs",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-03"
+}

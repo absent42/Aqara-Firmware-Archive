@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_4105",
+  "friendlyName": "Light Switch H2 EU (4 Buttons, 2 Channels)",
+  "firmwareVersion": "1.1.3.0",
+  "firmwareMD5": "0649379022c2fce791c21cfd83b54d12",
+  "fileSize": 1121724,
+  "releaseNotes": "Fix known issues and optimize the user experience",
+  "regions": [
+    "au",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-08"
+}

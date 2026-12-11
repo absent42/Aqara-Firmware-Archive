@@ -1,6 +1,6 @@
 # Firmware Archive Index
 
-251 device names, 303 models.
+252 device names, 304 models.
 
 | Device | Models | Regions |
 | --- | --- | --- |
@@ -98,6 +98,7 @@
 | [Outdoor Plug H2 EU_Zigbee](Outdoor%20Plug%20H2%20EU_Zigbee/) | lumi.plug.aeu006 | au, eu, us |
 | [Outdoor String Lights H1](Outdoor%20String%20Lights%20H1/) | aqara.matter.4447_6173, lumi.models.4447_6205 | au, cn, eu, us |
 | [Panel Hub AX100S](Panel%20Hub%20AX100S/) | lumi.gateway.agl015 | au, cn, eu, us |
+| [Panel Hub AX150S](Panel%20Hub%20AX150S/) | lumi.models.4447_2094 | cn |
 | [Panel Switch S100](Panel%20Switch%20S100/) | lumi.switch.acn066 | au, cn, eu, us |
 | [Pastel Spectrum Downlight Spotlight H1](Pastel%20Spectrum%20Downlight%20Spotlight%20H1/) | aqara.matter.4447_6179, lumi.models.4447_6208 | au, cn, us |
 | [Permanent Outdoor Lights H1](Permanent%20Outdoor%20Lights%20H1/) | aqara.matter.4447_6175, lumi.models.4447_6206 | au, cn, eu, us |

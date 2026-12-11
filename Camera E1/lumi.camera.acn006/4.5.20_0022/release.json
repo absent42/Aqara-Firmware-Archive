@@ -1,0 +1,15 @@
+{
+  "model": "lumi.camera.acn006",
+  "friendlyName": "Camera E1",
+  "firmwareVersion": "4.5.20_0022",
+  "firmwareMD5": "6683f2a769cbba07c46ac82cef458a54",
+  "fileSize": 27699304,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-11"
+}

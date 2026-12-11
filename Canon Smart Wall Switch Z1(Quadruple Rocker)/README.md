@@ -3,5 +3,5 @@
 ## [lumi.switch.acn055](lumi.switch.acn055/)
 
 - Regions: au, cn, eu, us
-- Latest: au: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/), cn: [0.0.0_0040](lumi.switch.acn055/0.0.0_0040/), eu: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/), us: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/)
-- Versions: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/) (2024-01-23), [0.0.0_0040](lumi.switch.acn055/0.0.0_0040/) (2025-08-29)
+- Latest: au: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/), cn: [0.0.0_0040](lumi.switch.acn055/0.0.0_0040/), eu: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/), us: [0.0.0_0047](lumi.switch.acn055/0.0.0_0047/)
+- Versions: [0.0.0_0031](lumi.switch.acn055/0.0.0_0031/) (2024-01-23), [0.0.0_0040](lumi.switch.acn055/0.0.0_0040/) (2025-08-29), [0.0.0_0047](lumi.switch.acn055/0.0.0_0047/) (2026-12-07)

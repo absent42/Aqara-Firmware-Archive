@@ -1,0 +1,15 @@
+{
+  "model": "lumi.models.4447_6218",
+  "friendlyName": "LED Bulb T2 (E14, RGB CCT)",
+  "firmwareVersion": "0017",
+  "firmwareMD5": "1559da65b853a35f28b207c34eab36e4",
+  "fileSize": 717662,
+  "releaseNotes": "1. Fix known issues",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-03"
+}
