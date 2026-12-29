@@ -1,0 +1,12 @@
+{
+  "model": "lumi.gateway.iragl8",
+  "friendlyName": "Hub M2 2022",
+  "firmwareVersion": "4.5.90_0011.0013",
+  "firmwareMD5": "81f73c4850989195b7a989a8807ea7df",
+  "fileSize": 17858664,
+  "releaseNotes": "1. Optimize device-related functions \n2. Fix known issues",
+  "regions": [
+    "us"
+  ],
+  "releaseDate": "2026-12-21"
+}

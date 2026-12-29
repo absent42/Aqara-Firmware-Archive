@@ -1,0 +1,15 @@
+{
+  "model": "aqara.matter.4447_6183",
+  "friendlyName": "LED Strip T2",
+  "firmwareVersion": "1.1.1.6",
+  "firmwareMD5": "8374acfc9e32abe3ea77780930b440c0",
+  "fileSize": 1392464,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-21"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_14365",
+  "friendlyName": "Smart Day and Night Honeycomb Shade",
+  "firmwareVersion": "1.0.0.2",
+  "firmwareMD5": "e644c1df926d18fc00580c42bc645657",
+  "fileSize": 1051840,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "cn",
+    "us"
+  ],
+  "releaseDate": "2026-10-12"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "lumi.models.4447_12321",
+  "friendlyName": "Camera Hub G520",
+  "firmwareVersion": "4.5.92_0004.0017",
+  "firmwareMD5": "b67baecd8502a2be23bb4e7661c50961",
+  "fileSize": 35041384,
+  "releaseNotes": "1. Fixed an issue where gesture recognition failed in some cases\n2. Fixed other known issues and improved system stability",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-23"
+}

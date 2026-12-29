@@ -1,0 +1,14 @@
+{
+  "model": "aqara.matter.4447_6175",
+  "friendlyName": "Permanent Outdoor Lights H1",
+  "firmwareVersion": "1.1.1.6",
+  "firmwareMD5": "3b40802de0e49fae5f21e0a184eda0e4",
+  "fileSize": 1392464,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-21"
+}

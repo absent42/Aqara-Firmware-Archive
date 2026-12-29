@@ -1,0 +1,15 @@
+{
+  "model": "aqara.matter.4447_6177",
+  "friendlyName": "Floor Lamp T1",
+  "firmwareVersion": "1.1.1.6",
+  "firmwareMD5": "701b3fdec0089024e32cf41ef5f231f2",
+  "fileSize": 1392464,
+  "releaseNotes": "",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "us"
+  ],
+  "releaseDate": "2026-12-21"
+}

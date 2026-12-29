@@ -1,6 +1,6 @@
 # Firmware Archive Index
 
-252 device names, 304 models.
+252 device names, 305 models.
 
 | Device | Models | Regions |
 | --- | --- | --- |
@@ -24,7 +24,7 @@
 | [Ceiling Light T1M](Ceiling%20Light%20T1M/) | lumi.light.acn032 | au, cn, eu, kr, ru, us |
 | [Climate Sensor W100](Climate%20Sensor%20W100/) | aqara.matter.4447_8196, lumi.sensor_ht.agl001 | au, cn, eu, kr, ru, us |
 | [Cube T1 Pro](Cube%20T1%20Pro/) | lumi.remote.cagl02 | cn, eu, kr |
-| [Curtain Controller C100](Curtain%20Controller%20C100/) | aqara.matter.4447_14386, lumi.models.4447_14469 | au, cn, eu, us |
+| [Curtain Controller C100](Curtain%20Controller%20C100/) | aqara.matter.4447_14386, lumi.models.4447_14469 | au, cn, eu, kr, us |
 | [Curtain Controller C2](Curtain%20Controller%20C2/) | lumi.curtain.hagl07 | cn, eu, kr, ru, us |
 | [Curtain Controller C200](Curtain%20Controller%20C200/) | lumi.curtain.acn018 | cn, us |
 | [Curtain Driver E1](Curtain%20Driver%20E1/) | lumi.curtain.acn003, lumi.curtain.agl001 | au, cn, eu, kr, ru, us |
@@ -138,7 +138,7 @@
 | [Smart Curtain Controller C3](Smart%20Curtain%20Controller%20C3/) | lumi.curtain.acn04 | cn |
 | [Smart Curtain Controller E1](Smart%20Curtain%20Controller%20E1/) | lumi.curtain.acn014 | cn |
 | [Smart Curtain Controller T2](Smart%20Curtain%20Controller%20T2/) | lumi.curtain.acn015 | cn |
-| [Smart Day and Night Honeycomb Shade](Smart%20Day%20and%20Night%20Honeycomb%20Shade/) | lumi.models.4447_14470 | au, cn, us |
+| [Smart Day and Night Honeycomb Shade](Smart%20Day%20and%20Night%20Honeycomb%20Shade/) | aqara.matter.4447_14365, lumi.models.4447_14470 | au, cn, us |
 | [Smart Dimmer Controller T1 Pro](Smart%20Dimmer%20Controller%20T1%20Pro/) | lumi.light.acn004 | au, cn, eu, kr, ru, us |
 | [Smart Door Lock A100](Smart%20Door%20Lock%20A100/) | aqara.lock.eicn01 | cn |
 | [Smart Door Lock B50](Smart%20Door%20Lock%20B50/) | lumi.lock.aus001 | au, us |

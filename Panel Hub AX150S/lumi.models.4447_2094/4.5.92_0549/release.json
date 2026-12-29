@@ -1,0 +1,12 @@
+{
+  "model": "lumi.models.4447_2094",
+  "friendlyName": "Panel Hub AX150S",
+  "firmwareVersion": "4.5.92_0549",
+  "firmwareMD5": "32424c9b33588fbf9e432e47008c4646",
+  "fileSize": 55222054,
+  "releaseNotes": "",
+  "regions": [
+    "cn"
+  ],
+  "releaseDate": "2026-12-29"
+}

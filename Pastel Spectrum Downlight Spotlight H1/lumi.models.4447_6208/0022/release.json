@@ -1,0 +1,14 @@
+{
+  "model": "lumi.models.4447_6208",
+  "friendlyName": "Pastel Spectrum Downlight Spotlight H1",
+  "firmwareVersion": "0022",
+  "firmwareMD5": "14a91fa0209767dfa31b2787e2d98c81",
+  "fileSize": 721502,
+  "releaseNotes": "1. Fix known issues",
+  "regions": [
+    "au",
+    "cn",
+    "us"
+  ],
+  "releaseDate": "2026-12-24"
+}

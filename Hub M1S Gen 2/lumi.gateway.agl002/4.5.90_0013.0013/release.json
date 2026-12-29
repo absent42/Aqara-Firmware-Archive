@@ -1,0 +1,12 @@
+{
+  "model": "lumi.gateway.agl002",
+  "friendlyName": "Hub M1S Gen 2",
+  "firmwareVersion": "4.5.90_0013.0013",
+  "firmwareMD5": "6f09597b5ca161dd22c256731c69fe58",
+  "fileSize": 17551464,
+  "releaseNotes": "Fix known issues, enhance system stability",
+  "regions": [
+    "eu"
+  ],
+  "releaseDate": "2026-12-21"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "aqara.matter.4447_8196",
+  "friendlyName": "Climate Sensor W100",
+  "firmwareVersion": "1.0.6.0",
+  "firmwareMD5": "5bcb25f2d5a5a85a8b808f1688591be7",
+  "fileSize": 1020348,
+  "releaseNotes": "1. Fix known issues and optimize user experience",
+  "regions": [
+    "au",
+    "cn",
+    "eu",
+    "kr",
+    "us"
+  ],
+  "releaseDate": "2026-12-23"
+}

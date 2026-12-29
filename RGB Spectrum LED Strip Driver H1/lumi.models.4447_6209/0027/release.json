@@ -1,0 +1,14 @@
+{
+  "model": "lumi.models.4447_6209",
+  "friendlyName": "RGB Spectrum LED Strip Driver H1",
+  "firmwareVersion": "0027",
+  "firmwareMD5": "313c551df177b70605be5c4e31ae9dbd",
+  "fileSize": 723134,
+  "releaseNotes": "1. Fix known issues",
+  "regions": [
+    "au",
+    "cn",
+    "us"
+  ],
+  "releaseDate": "2026-12-16"
+}

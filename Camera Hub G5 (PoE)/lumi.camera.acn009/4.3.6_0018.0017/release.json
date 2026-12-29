@@ -1,0 +1,13 @@
+{
+  "model": "lumi.camera.acn009",
+  "friendlyName": "Camera Hub G5 (PoE)",
+  "firmwareVersion": "4.3.6_0018.0017",
+  "firmwareMD5": "3ba1295b836cd8f33d2fc3412de7761f",
+  "fileSize": 42316363,
+  "releaseNotes": "1. Update device voice packages, and optimize the sound prompt effect\n2. Optimize the compatibility and stability of NAS function\n3. Upgrade Hub version to enhance system stability",
+  "regions": [
+    "au",
+    "us"
+  ],
+  "releaseDate": "2026-11-27"
+}
