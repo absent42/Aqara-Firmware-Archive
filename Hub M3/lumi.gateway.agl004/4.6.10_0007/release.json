@@ -1,0 +1,12 @@
+{
+  "model": "lumi.gateway.agl004",
+  "friendlyName": "Hub M3",
+  "firmwareVersion": "4.6.10_0007",
+  "firmwareMD5": "ad25e21c50686a46c63d8f923b12399f",
+  "fileSize": 31395944,
+  "releaseNotes": "Fix known issues, enhance system stability",
+  "regions": [
+    "eu"
+  ],
+  "releaseDate": "2026-12-30"
+}
